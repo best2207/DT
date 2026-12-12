@@ -11,7 +11,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-12T02:54:34+00:00"
+    "fetched_at": "2026-12-12T18:11:59+00:00"
   },
   {
     "title": "早报｜GPT - 6 . 3 Astra发布 ， 额度翻三倍 /《 影之刃零 》 获TGA最佳动作游戏 / OpenAI在上海设子公司",
@@ -25,7 +25,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-12T02:54:34+00:00"
+    "fetched_at": "2026-12-12T18:11:59+00:00"
   },
   {
     "title": "US to impose export controls on quantum computing technology",
@@ -39,9 +39,37 @@
     "china_related": false,
     "risk_level": "P2",
     "matched_companies": [],
-    "fetched_at": "2026-12-12T02:54:34+00:00",
+    "fetched_at": "2026-12-12T18:11:59+00:00",
     "short_url": "https://is.gd/y9yDFr",
-    "feishu_sent_at": "2026-12-12T02:54:36+00:00"
+    "feishu_sent_at": "2026-12-12T18:12:01+00:00"
+  },
+  {
+    "title": "同舟共济 破浪前行 _ 今日关注 _ 天津政务网",
+    "url": "https://www.tj.gov.cn/sy/jrgz/202612/t20261212_7686480.html",
+    "published": "20261212T013000Z",
+    "source": "tj.gov.cn",
+    "country": "China",
+    "snippet": "",
+    "type": "news",
+    "id": "2ce3e95f017cc75502a9",
+    "china_related": false,
+    "risk_level": "P3",
+    "matched_companies": [],
+    "fetched_at": "2026-12-12T18:11:59+00:00"
+  },
+  {
+    "title": "从  超级买家  看市场之机 （ 望海楼 · 四看  有底气④ ） ",
+    "url": "https://baijiahao.baidu.com/s?id=1884230795121430667",
+    "published": "20261212T013000Z",
+    "source": "baijiahao.baidu.com",
+    "country": "China",
+    "snippet": "",
+    "type": "news",
+    "id": "f71e7cb2249f748e42ad",
+    "china_related": false,
+    "risk_level": "P3",
+    "matched_companies": [],
+    "fetched_at": "2026-12-12T18:11:59+00:00"
   },
   {
     "title": "特稿｜从中国入世25年看全球经贸的  中国动能  ",
@@ -3926,6 +3954,308 @@
     "fetched_at": "2026-11-18T18:04:51+00:00"
   },
   {
+    "title": "Forged Steel Fittings From India and South Korea; Determinations",
+    "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25398/forged-steel-fittings-from-india-and-south-korea-determinations",
+    "published": "2026-12-14",
+    "source": "Federal Register",
+    "country": "US",
+    "snippet": "",
+    "type": "official_policy",
+    "id": "2bfcb22c752a23caadf7",
+    "china_related": false,
+    "risk_level": "P3",
+    "matched_companies": [],
+    "fetched_at": "2026-12-12T18:11:59+00:00"
+  },
+  {
+    "title": "Oil Country Tubular Goods From the Republic of Korea: Preliminary Results and Rescission, in Part, of Countervailing Duty Administrative Review; 2024",
+    "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25375/oil-country-tubular-goods-from-the-republic-of-korea-preliminary-results-and-rescission-in-part-of",
+    "published": "2026-12-14",
+    "source": "Federal Register",
+    "country": "US",
+    "snippet": "The U.S. Department of Commerce (Commerce) preliminarily determines that countervailable subsidies were not provided to SeAH Steel Corporation (SeAH Steel), a producer and exporter of oil country tubular goods (OCTG) from the Republic of Korea (Korea). The period of review (POR) is January 1, 2024, through December 31, 2024. In addition, Commerce is rescinding this review, in part, with respect to three companies. Interested parties are invited to comment on these preliminary results.",
+    "type": "official_policy",
+    "id": "1c470eed4cbb1d6eed8f",
+    "china_related": false,
+    "risk_level": "P2",
+    "matched_companies": [],
+    "fetched_at": "2026-12-12T18:11:59+00:00",
+    "short_url": "https://is.gd/CFD4PF",
+    "feishu_sent_at": "2026-12-12T18:12:01+00:00"
+  },
+  {
+    "title": "Crystalline Silicon Photovoltaic Cells, Whether or Not Assembled Into Modules, From the People's Republic of China: Final Results of Countervailing Duty Administrative Review; 2023",
+    "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25374/crystalline-silicon-photovoltaic-cells-whether-or-not-assembled-into-modules-from-the-peoples",
+    "published": "2026-12-14",
+    "source": "Federal Register",
+    "country": "US",
+    "snippet": "The U.S. Department of Commerce (Commerce) determines that countervailable subsidies are being provided to producers/exporters of crystalline silicon photovoltaic cells, whether or not assembled into modules (solar cells), from the People's Republic of China (China) during the period of review (POR) January 1, 2023, through December 31, 2023.",
+    "type": "official_policy",
+    "id": "599649c2c49c6a058c58",
+    "china_related": true,
+    "risk_level": "P2",
+    "matched_companies": [],
+    "fetched_at": "2026-12-12T18:11:59+00:00",
+    "short_url": "https://is.gd/K74xNb",
+    "feishu_sent_at": "2026-12-12T18:12:01+00:00"
+  },
+  {
+    "title": "Certain Oil Country Tubular Goods From Mexico: Amended Final Results of Antidumping Duty Administrative Review; 2023-2024",
+    "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25373/certain-oil-country-tubular-goods-from-mexico-amended-final-results-of-antidumping-duty",
+    "published": "2026-12-14",
+    "source": "Federal Register",
+    "country": "US",
+    "snippet": "The U.S. Department of Commerce (Commerce) is amending the final results of the administrative review of the antidumping duty (AD) order on certain oil country tubular goods (OCTG) from Mexico to correct a ministerial error. The period of review (POR) is November 1, 2023, through October 31, 2024.",
+    "type": "official_policy",
+    "id": "25215d794243f9ac5cf4",
+    "china_related": false,
+    "risk_level": "P2",
+    "matched_companies": [],
+    "fetched_at": "2026-12-12T18:11:59+00:00",
+    "short_url": "https://is.gd/BWZQAO",
+    "feishu_sent_at": "2026-12-12T18:12:01+00:00"
+  },
+  {
+    "title": "Union Pacific Corporation and Union Pacific Railroad Company-Control-Norfolk Southern Corporation and Norfolk Southern Railway Company",
+    "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25371/union-pacific-corporation-and-union-pacific-railroad-company-control-norfolk-southern-corporation",
+    "published": "2026-12-14",
+    "source": "Federal Register",
+    "country": "US",
+    "snippet": "The Surface Transportation Board (the Board) is accepting for consideration all responsive applications filed in Docket Nos. FD 36873 (Sub-No. 2) through (Sub-No. 57) listed in Appendix A. All the responsive applications, which are embraced by this decision, relate to the revised, primary application filed on April 30, 2026 (the Revised Application), by Union Pacific Corporation (UPC) and Union Pacific Railroad Company (UP) (collectively, Union Pacific) and Norfolk Southern Corporation (NSC) and Norfolk Southern Railway Company (NS) (collectively, Norfolk Southern) (Union Pacific and Norfolk Southern collectively, Applicants).",
+    "type": "official_policy",
+    "id": "1920960b2288ffd366f0",
+    "china_related": false,
+    "risk_level": "P3",
+    "matched_companies": [],
+    "fetched_at": "2026-12-12T18:11:59+00:00"
+  },
+  {
+    "title": "Combined Notice of Filings #1",
+    "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25359/combined-notice-of-filings-1",
+    "published": "2026-12-14",
+    "source": "Federal Register",
+    "country": "US",
+    "snippet": "",
+    "type": "official_policy",
+    "id": "99a86e53c77831b9842e",
+    "china_related": false,
+    "risk_level": "P3",
+    "matched_companies": [],
+    "fetched_at": "2026-12-12T18:11:59+00:00"
+  },
+  {
+    "title": "Limitation of Duty-Free Imports of Apparel Articles Assembled in Haiti Under the Caribbean Basin Economic Recovery Act",
+    "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25322/limitation-of-duty-free-imports-of-apparel-articles-assembled-in-haiti-under-the-caribbean-basin",
+    "published": "2026-12-14",
+    "source": "Federal Register",
+    "country": "US",
+    "snippet": "The Caribbean Basin Economic Recovery Act, as amended, provides duty-free treatment for certain apparel articles imported directly from Haiti. One of the preferences is known as the \"value- added\" provision, which provides preferential tariff treatment for apparel that meets a minimum threshold percentage of value added in Haiti, certain other beneficiary and free trade agreement countries, and/or the United States. The provision is subject to a quantitative limitation, which is a percentage of total apparel imports into the United States for the previous 12-month period for which data are available. For the period from December 20, 2026 through December 19, 2027, the quantity of imports eligible for preferential treatment under the value-added provision is 302,711,802 square meters equivalent.",
+    "type": "official_policy",
+    "id": "fb62b8a41d460260d1ce",
+    "china_related": false,
+    "risk_level": "P2",
+    "matched_companies": [],
+    "fetched_at": "2026-12-12T18:11:59+00:00",
+    "short_url": "https://is.gd/vCSxFs",
+    "feishu_sent_at": "2026-12-12T18:12:01+00:00"
+  },
+  {
+    "title": "Certain Glass Substrates for Liquid Crystal Displays, Products Containing the Same, and Methods for Manufacturing the Same; Notice of the Commission's Final Determination Finding a Violation of Section 337; Issuance of a Limited Exclusion Order; Termination of the Investigation",
+    "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25318/certain-glass-substrates-for-liquid-crystal-displays-products-containing-the-same-and-methods-for",
+    "published": "2026-12-14",
+    "source": "Federal Register",
+    "country": "US",
+    "snippet": "Notice is hereby given that the U.S. International Trade Commission (\"Commission\") has found a violation of section 337 in the above-captioned investigation. The Commission has determined to issue a limited exclusion order (\"LEO\") prohibiting the unlicensed entry of certain glass substrates for liquid crystal displays, products containing the same, and methods for manufacturing the same that are manufactured by or on behalf of, or imported by or on behalf of, certain respondents. The investigation is terminated.",
+    "type": "official_policy",
+    "id": "d032225237b61e4c56a8",
+    "china_related": false,
+    "risk_level": "P3",
+    "matched_companies": [],
+    "fetched_at": "2026-12-12T18:11:59+00:00"
+  },
+  {
+    "title": "Stainless Steel Flanges From India: Preliminary Results and Rescission, in Part, of Countervailing Duty Administrative Review; 2024",
+    "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25279/stainless-steel-flanges-from-india-preliminary-results-and-rescission-in-part-of-countervailing-duty",
+    "published": "2026-12-14",
+    "source": "Federal Register",
+    "country": "US",
+    "snippet": "The U.S. Department of Commerce (Commerce) preliminarily determines that countervailable subsidies were provided to Echjay Forgings Private Limited (Echjay), a producer and exporter of stainless steel flanges from India. The period of review (POR) is January 1, 2024, through December 31, 2024. In addition, Commerce is rescinding this review, in part, with respect to two companies. Interested parties are invited to comment on these preliminary results.",
+    "type": "official_policy",
+    "id": "1263d944f504717fe5f0",
+    "china_related": false,
+    "risk_level": "P2",
+    "matched_companies": [],
+    "fetched_at": "2026-12-12T18:11:59+00:00",
+    "short_url": "https://is.gd/XDRIvs",
+    "feishu_sent_at": "2026-12-12T18:12:01+00:00"
+  },
+  {
+    "title": "Certain Plastic Balloons From the People's Republic of China: Initiation of Countervailing Duty Investigation",
+    "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25278/certain-plastic-balloons-from-the-peoples-republic-of-china-initiation-of-countervailing-duty",
+    "published": "2026-12-14",
+    "source": "Federal Register",
+    "country": "US",
+    "snippet": "",
+    "type": "official_policy",
+    "id": "c746b5ace02465688d5c",
+    "china_related": true,
+    "risk_level": "P2",
+    "matched_companies": [],
+    "fetched_at": "2026-12-12T18:11:59+00:00",
+    "short_url": "https://is.gd/Y1wzsX",
+    "feishu_sent_at": "2026-12-12T18:12:01+00:00"
+  },
+  {
+    "title": "Certain Plastic Balloons From the People's Republic of China: Initiation of Less-Than-Fair-Value Investigation",
+    "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25277/certain-plastic-balloons-from-the-peoples-republic-of-china-initiation-of-less-than-fair-value",
+    "published": "2026-12-14",
+    "source": "Federal Register",
+    "country": "US",
+    "snippet": "",
+    "type": "official_policy",
+    "id": "74308497b937438eedcd",
+    "china_related": true,
+    "risk_level": "P2",
+    "matched_companies": [],
+    "fetched_at": "2026-12-12T18:11:59+00:00",
+    "short_url": "https://is.gd/Ttf84m",
+    "feishu_sent_at": "2026-12-12T18:12:01+00:00"
+  },
+  {
+    "title": "Truck Bed Covers From the People's Republic of China: Countervailing Duty Order",
+    "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25276/truck-bed-covers-from-the-peoples-republic-of-china-countervailing-duty-order",
+    "published": "2026-12-14",
+    "source": "Federal Register",
+    "country": "US",
+    "snippet": "Based on affirmative final determination by the U.S. Department of Commerce (Commerce) and the U.S. International Trade Commission (ITC), Commerce is issuing a countervailing duty order on truck bed covers from the People's Republic of China (China).",
+    "type": "official_policy",
+    "id": "0fb09d7c94cdbe232c50",
+    "china_related": true,
+    "risk_level": "P2",
+    "matched_companies": [],
+    "fetched_at": "2026-12-12T18:11:59+00:00",
+    "short_url": "https://is.gd/HmoBhU",
+    "feishu_sent_at": "2026-12-12T18:12:01+00:00"
+  },
+  {
+    "title": "Certain Hot-Rolled Steel Flat Products From the Republic of Korea: Preliminary Results and Rescission, in Part, of Countervailing Duty Administrative Review; 2024",
+    "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25275/certain-hot-rolled-steel-flat-products-from-the-republic-of-korea-preliminary-results-and-rescission",
+    "published": "2026-12-14",
+    "source": "Federal Register",
+    "country": "US",
+    "snippet": "The U.S. Department of Commerce (Commerce) preliminarily determines that countervailable subsidies were provided to producers and exporters of certain hot-rolled steel flat products (hot-rolled steel) from the Republic of Korea (Korea), during the period of review (POR) from January 1, 2024, through December 31, 2024. In addition, Commerce is rescinding this review, in part, with respect to 13 companies. Interested parties are invited to comment on these preliminary results.",
+    "type": "official_policy",
+    "id": "714404e568cb8abb18b7",
+    "china_related": false,
+    "risk_level": "P2",
+    "matched_companies": [],
+    "fetched_at": "2026-12-12T18:11:59+00:00",
+    "short_url": "https://is.gd/HmP5VB",
+    "feishu_sent_at": "2026-12-12T18:12:01+00:00"
+  },
+  {
+    "title": "Carbon and Certain Alloy Steel Wire Rod From Mexico: Preliminary Results and Partial Rescission of the Antidumping Duty Administrative Review; 2024-2025",
+    "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25274/carbon-and-certain-alloy-steel-wire-rod-from-mexico-preliminary-results-and-partial-rescission-of",
+    "published": "2026-12-14",
+    "source": "Federal Register",
+    "country": "US",
+    "snippet": "The U.S. Department of Commerce (Commerce) preliminarily determines that sales of carbon and certain alloy steel wire rod (wire rod) from Mexico were made at less than normal value (NV) during the period of review (POR), October 1, 2024, through September 30, 2025. In addition, we are rescinding the review with respect to six companies. Interested parties are invited to comment on these preliminary results of review.",
+    "type": "official_policy",
+    "id": "08358af4b9fd22dd0d6b",
+    "china_related": false,
+    "risk_level": "P2",
+    "matched_companies": [],
+    "fetched_at": "2026-12-12T18:11:59+00:00",
+    "short_url": "https://is.gd/gjRPJq",
+    "feishu_sent_at": "2026-12-12T18:12:01+00:00"
+  },
+  {
+    "title": "Voluntary Tanker Agreement: Proposed Changes Regarding Vessels Built or Repaired in Countries Subject to a United States Arms Embargo",
+    "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25370/voluntary-tanker-agreement-proposed-changes-regarding-vessels-built-or-repaired-in-countries-subject",
+    "published": "2026-12-14",
+    "source": "Federal Register",
+    "country": "US",
+    "snippet": "MARAD announces that it will no longer enter into a Voluntary Tanker Agreement (VTA) to enroll vessels constructed or reconstructed in a country or by persons (entities) with respect to which the United States maintains an arms embargo as identified by the Secretary of State (hereinafter, \"arms embargoed countries\" or \"covered countries and entities\"). This new policy will also apply to MARAD's award of all Tanker Security Program (TSP) Operating Agreements and to existing TSP agreements whenever a replacement vessel is being considered for approval. MARAD intends to work with other stakeholder agencies to modify VTAs by prohibiting vessels subject to a VTA from obtaining repairs in shipyards located in or controlled by arms embargoed countries or entities, except for emergency repairs that become necessary while the vessel is under way. MARAD intends that, when modified, the agreements would prohibit VTA holders from chartering, financing, or insuring VTA subject vessels with entities located in or controlled by covered countries or entities.",
+    "type": "official_policy",
+    "id": "eb82e29eba57e456bb2d",
+    "china_related": false,
+    "risk_level": "P3",
+    "matched_companies": [],
+    "fetched_at": "2026-12-12T18:11:59+00:00"
+  },
+  {
+    "title": "Agency Information Collection Activities; Submission to the Office of Management and Budget; Federal Fish and Wildlife Permit Applications and Reports-Migratory Birds",
+    "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25363/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-federal",
+    "published": "2026-12-14",
+    "source": "Federal Register",
+    "country": "US",
+    "snippet": "In accordance with the Paperwork Reduction Act of 1995, we, the U.S. Fish and Wildlife Service (Service), are proposing to revise two existing information collections and proposing two new information collections.",
+    "type": "official_policy",
+    "id": "a66bb2037a94e31ee978",
+    "china_related": false,
+    "risk_level": "P3",
+    "matched_companies": [],
+    "fetched_at": "2026-12-12T18:11:59+00:00"
+  },
+  {
+    "title": "Approval Requirements for Issuance of Payment Stablecoins by Subsidiaries of FDIC-Supervised Insured Depository Institutions and GENIUS Act Requirements and Standards for FDIC-Supervised Permitted Payment Stablecoin Issuers and Insured Depository Institutions",
+    "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25361/approval-requirements-for-issuance-of-payment-stablecoins-by-subsidiaries-of-fdic-supervised-insured",
+    "published": "2026-12-14",
+    "source": "Federal Register",
+    "country": "US",
+    "snippet": "As authorized and directed by the Guiding and Establishing National Innovation for U.S. Stablecoins Act, the Federal Deposit Insurance Corporation (FDIC) is adopting a final rule to establish procedures for FDIC-supervised insured depository institutions (IDIs) to apply for and obtain FDIC approval to issue payment stablecoins through subsidiaries that, once approved, will be FDIC-supervised permitted payment stablecoin issuers (PPSIs); set certain prudential and risk management requirements and standards that will apply to PPSIs, as well as disclosure and reporting requirements; codify requirements for PPSIs and IDIs providing payment stablecoin-related custodial and safekeeping services; provide for adjustments to bank capital rules for IDIs consolidated with PPSI subsidiaries; clarify deposit insurance coverage rules applied to deposits that are identified as reserve assets for payment stablecoins and other stablecoins; and update certain other deposit insurance rules to clarify the treatment of tokenized deposits.",
+    "type": "official_policy",
+    "id": "2826da0a8ae01b5b8130",
+    "china_related": false,
+    "risk_level": "P3",
+    "matched_companies": [],
+    "fetched_at": "2026-12-12T18:11:59+00:00"
+  },
+  {
+    "title": "Agency Information Collection Activities; Submission to the Office of Management and Budget (OMB) for Review and Approval; Comment Request; Import, End-User, Delivery Verification Certificates and Firearms Entry Clearance Requirements",
+    "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25325/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-omb-for",
+    "published": "2026-12-14",
+    "source": "Federal Register",
+    "country": "US",
+    "snippet": "The Department of Commerce, in accordance with the Paperwork Reduction Act of 1995 (PRA), invites the general public and other Federal agencies to comment on proposed, and continuing information collections, which helps us assess the impact of our information collection requirements and minimize the public's reporting burden. The purpose of this notice is to allow for 60 days of public comment preceding submission of the collection to OMB.",
+    "type": "official_policy",
+    "id": "ccb6721dae3408d51e9e",
+    "china_related": false,
+    "risk_level": "P3",
+    "matched_companies": [],
+    "fetched_at": "2026-12-12T18:11:59+00:00"
+  },
+  {
+    "title": "Information Collection Requirement; Defense Federal Acquisition Regulation Supplement (DFARS) Part 247, Transportation and Related Clauses",
+    "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25305/information-collection-requirement-defense-federal-acquisition-regulation-supplement-dfars-part-247",
+    "published": "2026-12-14",
+    "source": "Federal Register",
+    "country": "US",
+    "snippet": "The Defense Acquisition Regulations System has submitted to OMB for clearance the following proposal for collection of information under the provisions of the Paperwork Reduction Act.",
+    "type": "official_policy",
+    "id": "0b01261231e345c649ba",
+    "china_related": false,
+    "risk_level": "P3",
+    "matched_companies": [],
+    "fetched_at": "2026-12-12T18:11:59+00:00"
+  },
+  {
+    "title": "Large Diameter Welded Pipe From Canada: Rescission of Changed Circumstances Review",
+    "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25372/large-diameter-welded-pipe-from-canada-rescission-of-changed-circumstances-review",
+    "published": "2026-12-14",
+    "source": "Federal Register",
+    "country": "US",
+    "snippet": "The U.S. Department of Commerce (Commerce) is rescinding the changed circumstances review (CCR) of the antidumping duty (AD) order on large diameter welded pipe (LDWP) from Canada to determine whether Interpro Pipe & Steel Inc. (Interpro) is the successor-in-interest (SII) to Evraz Inc. NA Canada (Evraz).",
+    "type": "official_policy",
+    "id": "b2c5371b1da9da333583",
+    "china_related": false,
+    "risk_level": "P2",
+    "matched_companies": [],
+    "fetched_at": "2026-12-12T18:11:59+00:00",
+    "short_url": "https://is.gd/oR07rQ",
+    "feishu_sent_at": "2026-12-12T18:12:01+00:00"
+  },
+  {
     "title": "Notice of Scope Ruling Applications Filed in Antidumping and Countervailing Duty Proceedings",
     "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25245/notice-of-scope-ruling-applications-filed-in-antidumping-and-countervailing-duty-proceedings",
     "published": "2026-12-11",
@@ -3937,9 +4267,9 @@
     "china_related": false,
     "risk_level": "P2",
     "matched_companies": [],
-    "fetched_at": "2026-12-12T02:54:34+00:00",
+    "fetched_at": "2026-12-12T18:11:59+00:00",
     "short_url": "https://is.gd/qDc90I",
-    "feishu_sent_at": "2026-12-12T02:54:36+00:00"
+    "feishu_sent_at": "2026-12-12T18:12:01+00:00"
   },
   {
     "title": "Certain Hot-Rolled Steel Flat Products From Japan: Preliminary Results and Intent To Rescind, in Part, of Antidumping Duty Administrative Review; 2024-2025",
@@ -3953,9 +4283,9 @@
     "china_related": false,
     "risk_level": "P2",
     "matched_companies": [],
-    "fetched_at": "2026-12-12T02:54:34+00:00",
+    "fetched_at": "2026-12-12T18:11:59+00:00",
     "short_url": "https://is.gd/T7v1PZ",
-    "feishu_sent_at": "2026-12-12T02:54:36+00:00"
+    "feishu_sent_at": "2026-12-12T18:12:01+00:00"
   },
   {
     "title": "Certain Amine Compounds From the People's Republic of China: Postponement of Preliminary Determination in the Countervailing Duty Investigation",
@@ -3969,9 +4299,9 @@
     "china_related": true,
     "risk_level": "P2",
     "matched_companies": [],
-    "fetched_at": "2026-12-12T02:54:34+00:00",
+    "fetched_at": "2026-12-12T18:11:59+00:00",
     "short_url": "https://is.gd/6Uo0e3",
-    "feishu_sent_at": "2026-12-12T02:54:36+00:00"
+    "feishu_sent_at": "2026-12-12T18:12:01+00:00"
   },
   {
     "title": "Termination of Family Reunification Parole Processes for Colombians, Cubans, Ecuadorians, Guatemalans, Haitians, Hondurans, and Salvadorans",
@@ -3985,7 +4315,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-12T02:54:34+00:00"
+    "fetched_at": "2026-12-12T18:11:59+00:00"
   },
   {
     "title": "Combined Notice of Filings #1",
@@ -3999,7 +4329,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-12T02:54:34+00:00"
+    "fetched_at": "2026-12-12T18:11:59+00:00"
   },
   {
     "title": "New Date for the Spring 2027 Customs Broker's License Examination",
@@ -4013,7 +4343,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-12T02:54:34+00:00"
+    "fetched_at": "2026-12-12T18:11:59+00:00"
   },
   {
     "title": "Certain Electronic Control Units and Products Containing the Same; Notice of Institution of Investigation",
@@ -4027,9 +4357,9 @@
     "china_related": false,
     "risk_level": "P2",
     "matched_companies": [],
-    "fetched_at": "2026-12-12T02:54:34+00:00",
+    "fetched_at": "2026-12-12T18:11:59+00:00",
     "short_url": "https://is.gd/lIQp3L",
-    "feishu_sent_at": "2026-12-12T02:54:36+00:00"
+    "feishu_sent_at": "2026-12-12T18:12:01+00:00"
   },
   {
     "title": "Certain Dynamic Random Access Memory (DRAM) Devices and Nand Flash Memory Devices, Products Containing the Same, and Components Thereof; Notice of Institution of Investigation",
@@ -4043,9 +4373,9 @@
     "china_related": false,
     "risk_level": "P2",
     "matched_companies": [],
-    "fetched_at": "2026-12-12T02:54:34+00:00",
+    "fetched_at": "2026-12-12T18:11:59+00:00",
     "short_url": "https://is.gd/Il7vGu",
-    "feishu_sent_at": "2026-12-12T02:54:36+00:00"
+    "feishu_sent_at": "2026-12-12T18:12:01+00:00"
   },
   {
     "title": "Self-Regulatory Organizations; LCH SA; Notice of Filing and Immediate Effectiveness of Proposed Rule Change Relating to the CDSClear Fee Grid",
@@ -4059,7 +4389,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-12T02:54:34+00:00"
+    "fetched_at": "2026-12-12T18:11:59+00:00"
   },
   {
     "title": "Certain Steel Nails From the Republic of Korea, Malaysia, the Sultanate of Oman, Taiwan, and the Socialist Republic of Vietnam: Continuation of Antidumping Duty Orders",
@@ -4073,9 +4403,9 @@
     "china_related": false,
     "risk_level": "P2",
     "matched_companies": [],
-    "fetched_at": "2026-12-12T02:54:34+00:00",
+    "fetched_at": "2026-12-12T18:11:59+00:00",
     "short_url": "https://is.gd/zGUu0V",
-    "feishu_sent_at": "2026-12-12T02:54:36+00:00"
+    "feishu_sent_at": "2026-12-12T18:12:01+00:00"
   },
   {
     "title": "Exercise of Time-Limited Authority To Increase the Fiscal Year 2027 Numerical Limitation for the H-2B Temporary Nonagricultural Worker Program",
@@ -4089,7 +4419,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-12T02:54:34+00:00"
+    "fetched_at": "2026-12-12T18:11:59+00:00"
   },
   {
     "title": "Certain Low-Speed Personal Transportation Vehicles From the People's Republic of China: Notice of Covered Merchandise Referral and Initiation of Covered Merchandise Inquiry",
