@@ -1,5 +1,267 @@
 [
   {
+    "title": "India - US trade deal : How a $500 billion ambition could reshape the fortunes of nearly 50 stocks",
+    "url": "https://economictimes.indiatimes.com/markets/stocks/news/first-canada-now-india-us-trade-deal-puts-nearly-50-stocks-under-spotlight-as-nations-eye-500-billion-by-2030/articleshow/136745241.cms",
+    "published": "20261215T043000Z",
+    "source": "economictimes.indiatimes.com",
+    "country": "India",
+    "snippet": "",
+    "type": "news",
+    "id": "b5b63c2d9491867036bb",
+    "china_related": false,
+    "risk_level": "P3",
+    "matched_companies": [],
+    "fetched_at": "2026-12-15T08:00:58+00:00"
+  },
+  {
+    "title": "India - US trade deal could create 10 lakh jobs , benefit USD 30 billion exports : CTI",
+    "url": "http://www.cambodiantimes.com/news/279504470/india-us-trade-deal-could-create-10-lakh-jobs-benefit-usd-30-billion-exports-cti",
+    "published": "20261215T043000Z",
+    "source": "cambodiantimes.com",
+    "country": "Cambodia",
+    "snippet": "",
+    "type": "news",
+    "id": "08c649ee2e3aa65ef078",
+    "china_related": false,
+    "risk_level": "P3",
+    "matched_companies": [],
+    "fetched_at": "2026-12-15T08:00:58+00:00"
+  },
+  {
+    "title": "US , Vietnam sign trade deal that includes purchase of Boeing planes",
+    "url": "https://www.wsbradio.com/news/politics/us-vietnam-sign/6ID72HLAD44EBHSTSNTBNOVR2A/",
+    "published": "20261215T043000Z",
+    "source": "wsbradio.com",
+    "country": "United States",
+    "snippet": "",
+    "type": "news",
+    "id": "d89591098f48265fa127",
+    "china_related": false,
+    "risk_level": "P3",
+    "matched_companies": [],
+    "fetched_at": "2026-12-15T08:00:58+00:00"
+  },
+  {
+    "title": "Trump eyes US oil exports to China for first time in two years",
+    "url": "https://www.businesstimes.com.sg/international/trump-eyes-us-oil-exports-china-first-time-two-years",
+    "published": "20261215T043000Z",
+    "source": "businesstimes.com.sg",
+    "country": "Singapore",
+    "snippet": "",
+    "type": "news",
+    "id": "97ab1f39e0eb2590a13b",
+    "china_related": true,
+    "risk_level": "P2",
+    "matched_companies": [],
+    "fetched_at": "2026-12-15T08:00:58+00:00",
+    "short_url": "https://is.gd/RZt3vx",
+    "feishu_sent_at": "2026-12-15T08:01:02+00:00"
+  },
+  {
+    "title": "美越簽貿易協議 含購波音及取消對美關稅",
+    "url": "https://www.singtaousa.com/2026/12/14/news/world/us-vietnam-sign-trade-deal-that-includes-boeing-planes-and-end-to-nearly-all-tariffs-on-us-goods/",
+    "published": "20261215T043000Z",
+    "source": "singtaousa.com",
+    "country": "China",
+    "snippet": "",
+    "type": "news",
+    "id": "b27eaaae6b98fff1e396",
+    "china_related": false,
+    "risk_level": "P3",
+    "matched_companies": [],
+    "fetched_at": "2026-12-15T08:00:58+00:00"
+  },
+  {
+    "title": "Asian stocks near three - week low amid AI worries",
+    "url": "https://www.dailyliberal.com.au/story/9409603/asian-stocks-near-three-week-low-amid-ai-worries/",
+    "published": "20261215T043000Z",
+    "source": "dailyliberal.com.au",
+    "country": "Australia",
+    "snippet": "",
+    "type": "news",
+    "id": "357be236b553db6afb5b",
+    "china_related": false,
+    "risk_level": "P3",
+    "matched_companies": [],
+    "fetched_at": "2026-12-15T08:00:58+00:00"
+  },
+  {
+    "title": "G20 Summit : Xi Jinping concedes EU trade imbalances but warns against  de - Sinicisation  ",
+    "url": "https://www.businesstimes.com.sg/international/g20-summit-xi-jinping-concedes-eu-trade-imbalances-warns-against-de-sinicisation",
+    "published": "20261215T043000Z",
+    "source": "businesstimes.com.sg",
+    "country": "Singapore",
+    "snippet": "",
+    "type": "news",
+    "id": "7514e1d4ab07ab113280",
+    "china_related": false,
+    "risk_level": "P3",
+    "matched_companies": [],
+    "fetched_at": "2026-12-15T08:00:58+00:00"
+  },
+  {
+    "title": "Asian stocks near 3 - week low as Oracle offers little relief to AI worries",
+    "url": "https://www.freemalaysiatoday.com/category/business/2026/12/15/asian-stocks-near-3-week-low-as-oracle-offers-little-relief-to-ai-worries",
+    "published": "20261215T043000Z",
+    "source": "freemalaysiatoday.com",
+    "country": "Malaysia",
+    "snippet": "",
+    "type": "news",
+    "id": "375051f6b11bd1c2576c",
+    "china_related": false,
+    "risk_level": "P3",
+    "matched_companies": [],
+    "fetched_at": "2026-12-15T08:00:58+00:00"
+  },
+  {
+    "title": "17 % US tariff to give Indian exports competitive edge over Asian rivals under interim trade deal",
+    "url": "http://www.bangladeshsun.com/news/279504005/17-us-tariff-to-give-indian-exports-competitive-edge-over-asian-rivals-under-interim-trade-deal",
+    "published": "20261215T033000Z",
+    "source": "bangladeshsun.com",
+    "country": "Bangladesh",
+    "snippet": "",
+    "type": "news",
+    "id": "0d823e082525baffecb8",
+    "china_related": false,
+    "risk_level": "P2",
+    "matched_companies": [],
+    "fetched_at": "2026-12-15T08:00:58+00:00",
+    "short_url": "https://is.gd/bOrDQv",
+    "feishu_sent_at": "2026-12-15T08:01:02+00:00"
+  },
+  {
+    "title": "A quarter - century in the WTO -- Beijing Review",
+    "url": "https://www.bjreview.com/Opinion/Fact_Check/202612/t20261207_800453238.html",
+    "published": "20261215T033000Z",
+    "source": "bjreview.com",
+    "country": "China",
+    "snippet": "",
+    "type": "news",
+    "id": "b4d56be876a96d3e9f91",
+    "china_related": false,
+    "risk_level": "P3",
+    "matched_companies": [],
+    "fetched_at": "2026-12-15T08:00:58+00:00"
+  },
+  {
+    "title": "17 % US tariff to give Indian exports competitive edge over Asian rivals under interim trade deal",
+    "url": "http://www.bruneinews.net/news/279504005/17-us-tariff-to-give-indian-exports-competitive-edge-over-asian-rivals-under-interim-trade-deal",
+    "published": "20261215T033000Z",
+    "source": "bruneinews.net",
+    "country": "Malaysia",
+    "snippet": "",
+    "type": "news",
+    "id": "42fbcea507080d6f5ac4",
+    "china_related": false,
+    "risk_level": "P2",
+    "matched_companies": [],
+    "fetched_at": "2026-12-15T08:00:58+00:00",
+    "short_url": "https://is.gd/56MNMI",
+    "feishu_sent_at": "2026-12-15T08:01:02+00:00"
+  },
+  {
+    "title": "17 % US tariff to give Indian exports competitive edge over Asian rivals under interim trade deal",
+    "url": "http://www.myanmarnews.net/news/279504005/17-us-tariff-to-give-indian-exports-competitive-edge-over-asian-rivals-under-interim-trade-deal",
+    "published": "20261215T033000Z",
+    "source": "myanmarnews.net",
+    "country": "Myanmar",
+    "snippet": "",
+    "type": "news",
+    "id": "880c7b9c54bf5689436e",
+    "china_related": false,
+    "risk_level": "P2",
+    "matched_companies": [],
+    "fetched_at": "2026-12-15T08:00:58+00:00",
+    "short_url": "https://is.gd/KM64Vi",
+    "feishu_sent_at": "2026-12-15T08:01:02+00:00"
+  },
+  {
+    "title": "ABD Başkanı Trump , G20 liderlerini Miamideki otelinde ağırlıyor",
+    "url": "https://www.haberler.com/guncel/abd-baskani-trump-g20-liderlerini-miami-deki-20525414-haberi/",
+    "published": "20261214T174500Z",
+    "source": "haberler.com",
+    "country": "Turkey",
+    "snippet": "",
+    "type": "news",
+    "id": "3f68712ebcadce3013e5",
+    "china_related": false,
+    "risk_level": "P3",
+    "matched_companies": [],
+    "fetched_at": "2026-12-15T08:00:58+00:00"
+  },
+  {
+    "title": "G20 Summit 2026 : G20 summit : Xi takes swipe at Trump tariffs , calls for US - China cooperation ; top developments",
+    "url": "https://timesofindia.indiatimes.com/world/us/g20-summit-xi-takes-swipe-at-trumps-tariffs-calls-for-us-china-cooperation-top-developments/articleshow/136736030.cms",
+    "published": "20261214T174500Z",
+    "source": "timesofindia.indiatimes.com",
+    "country": "India",
+    "snippet": "",
+    "type": "news",
+    "id": "2f4ab64a40f9df4b2bc5",
+    "china_related": true,
+    "risk_level": "P2",
+    "matched_companies": [],
+    "fetched_at": "2026-12-15T08:00:58+00:00",
+    "short_url": "https://timesofindia.indiatimes.com/world/us/g20-summit-xi-takes-swipe-at-trumps-tariffs-calls-for-us-china-cooperation-top-developments/articleshow/136736030.cms",
+    "feishu_sent_at": "2026-12-15T08:01:02+00:00"
+  },
+  {
+    "title": "India needs a new resilient supply chain playbook with Japan",
+    "url": "https://www.business-standard.com/opinion/columns/india-needs-a-new-resilient-supply-chain-playbook-with-japan-126121401442_1.html",
+    "published": "20261214T174500Z",
+    "source": "business-standard.com",
+    "country": "India",
+    "snippet": "",
+    "type": "news",
+    "id": "541c44f95e4e19691705",
+    "china_related": false,
+    "risk_level": "P3",
+    "matched_companies": [],
+    "fetched_at": "2026-12-15T08:00:58+00:00"
+  },
+  {
+    "title": "Xi Jinping warns G20 against trade restrictions , says cooperation key to addressing global trade imbalances",
+    "url": "https://news.webindia123.com/news/Articles/World/20261214/4532751.html",
+    "published": "20261214T174500Z",
+    "source": "news.webindia123.com",
+    "country": "India",
+    "snippet": "",
+    "type": "news",
+    "id": "db98582b67f43770ad59",
+    "china_related": false,
+    "risk_level": "P3",
+    "matched_companies": [],
+    "fetched_at": "2026-12-15T08:00:58+00:00"
+  },
+  {
+    "title": "कनाडा से CEPA के बाद अमेरिका के साथ BTA ; भारत की इस दौड़ से इन देशों के पेट में होगा दर्द , नंबर - 1 पर चीन",
+    "url": "https://navbharattimes.indiatimes.com/business/business-news/india-canada-cepa-us-bta-impact-on-china-and-other-countries/articleshow/136735663.cms",
+    "published": "20261214T174500Z",
+    "source": "navbharattimes.indiatimes.com",
+    "country": "India",
+    "snippet": "",
+    "type": "news",
+    "id": "a1b75169537ae3cdee0a",
+    "china_related": false,
+    "risk_level": "P3",
+    "matched_companies": [],
+    "fetched_at": "2026-12-15T08:00:58+00:00"
+  },
+  {
+    "title": "  G20 다시 위대하게 … 한미 정상회담 가능성 속 트럼프 추켜세운 李",
+    "url": "https://www.edaily.co.kr/News/Read?newsId=01144726645678848&mediaCodeNo=257",
+    "published": "20261214T174500Z",
+    "source": "edaily.co.kr",
+    "country": "South Korea",
+    "snippet": "",
+    "type": "news",
+    "id": "ccfd5ad16bfd044e03dc",
+    "china_related": false,
+    "risk_level": "P3",
+    "matched_companies": [],
+    "fetched_at": "2026-12-15T08:00:58+00:00"
+  },
+  {
     "title": "Lutnick May Not Be the Only Trump Official the Senate Wants to Talk to , Sen . Kennedy Says",
     "url": "https://redstate.com/joesquire/2026/12/13/lutnick-may-not-be-the-only-trump-official-the-senate-wants-to-talk-to-sen-kennedy-says-n2210432",
     "published": "20261213T164500Z",
@@ -4063,7 +4325,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-14T10:45:44+00:00"
+    "fetched_at": "2026-12-15T08:00:58+00:00"
   },
   {
     "title": "Oil Country Tubular Goods From the Republic of Korea: Preliminary Results and Rescission, in Part, of Countervailing Duty Administrative Review; 2024",
@@ -4077,9 +4339,9 @@
     "china_related": false,
     "risk_level": "P2",
     "matched_companies": [],
-    "fetched_at": "2026-12-14T10:45:44+00:00",
+    "fetched_at": "2026-12-15T08:00:58+00:00",
     "short_url": "https://is.gd/CFD4PF",
-    "feishu_sent_at": "2026-12-14T10:45:46+00:00"
+    "feishu_sent_at": "2026-12-15T08:01:02+00:00"
   },
   {
     "title": "Crystalline Silicon Photovoltaic Cells, Whether or Not Assembled Into Modules, From the People's Republic of China: Final Results of Countervailing Duty Administrative Review; 2023",
@@ -4093,9 +4355,9 @@
     "china_related": true,
     "risk_level": "P2",
     "matched_companies": [],
-    "fetched_at": "2026-12-14T10:45:44+00:00",
+    "fetched_at": "2026-12-15T08:00:58+00:00",
     "short_url": "https://is.gd/K74xNb",
-    "feishu_sent_at": "2026-12-14T10:45:46+00:00"
+    "feishu_sent_at": "2026-12-15T08:01:02+00:00"
   },
   {
     "title": "Certain Oil Country Tubular Goods From Mexico: Amended Final Results of Antidumping Duty Administrative Review; 2023-2024",
@@ -4109,9 +4371,9 @@
     "china_related": false,
     "risk_level": "P2",
     "matched_companies": [],
-    "fetched_at": "2026-12-14T10:45:44+00:00",
+    "fetched_at": "2026-12-15T08:00:58+00:00",
     "short_url": "https://is.gd/BWZQAO",
-    "feishu_sent_at": "2026-12-14T10:45:46+00:00"
+    "feishu_sent_at": "2026-12-15T08:01:02+00:00"
   },
   {
     "title": "Union Pacific Corporation and Union Pacific Railroad Company-Control-Norfolk Southern Corporation and Norfolk Southern Railway Company",
@@ -4125,7 +4387,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-14T10:45:44+00:00"
+    "fetched_at": "2026-12-15T08:00:58+00:00"
   },
   {
     "title": "Combined Notice of Filings #1",
@@ -4139,7 +4401,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-14T10:45:44+00:00"
+    "fetched_at": "2026-12-15T08:00:58+00:00"
   },
   {
     "title": "Limitation of Duty-Free Imports of Apparel Articles Assembled in Haiti Under the Caribbean Basin Economic Recovery Act",
@@ -4153,9 +4415,9 @@
     "china_related": false,
     "risk_level": "P2",
     "matched_companies": [],
-    "fetched_at": "2026-12-14T10:45:44+00:00",
+    "fetched_at": "2026-12-15T08:00:58+00:00",
     "short_url": "https://is.gd/vCSxFs",
-    "feishu_sent_at": "2026-12-14T10:45:46+00:00"
+    "feishu_sent_at": "2026-12-15T08:01:02+00:00"
   },
   {
     "title": "Certain Glass Substrates for Liquid Crystal Displays, Products Containing the Same, and Methods for Manufacturing the Same; Notice of the Commission's Final Determination Finding a Violation of Section 337; Issuance of a Limited Exclusion Order; Termination of the Investigation",
@@ -4169,7 +4431,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-14T10:45:44+00:00"
+    "fetched_at": "2026-12-15T08:00:58+00:00"
   },
   {
     "title": "Stainless Steel Flanges From India: Preliminary Results and Rescission, in Part, of Countervailing Duty Administrative Review; 2024",
@@ -4183,9 +4445,9 @@
     "china_related": false,
     "risk_level": "P2",
     "matched_companies": [],
-    "fetched_at": "2026-12-14T10:45:44+00:00",
+    "fetched_at": "2026-12-15T08:00:58+00:00",
     "short_url": "https://is.gd/XDRIvs",
-    "feishu_sent_at": "2026-12-14T10:45:46+00:00"
+    "feishu_sent_at": "2026-12-15T08:01:02+00:00"
   },
   {
     "title": "Certain Plastic Balloons From the People's Republic of China: Initiation of Countervailing Duty Investigation",
@@ -4199,9 +4461,9 @@
     "china_related": true,
     "risk_level": "P2",
     "matched_companies": [],
-    "fetched_at": "2026-12-14T10:45:44+00:00",
+    "fetched_at": "2026-12-15T08:00:58+00:00",
     "short_url": "https://is.gd/Y1wzsX",
-    "feishu_sent_at": "2026-12-14T10:45:46+00:00"
+    "feishu_sent_at": "2026-12-15T08:01:02+00:00"
   },
   {
     "title": "Certain Plastic Balloons From the People's Republic of China: Initiation of Less-Than-Fair-Value Investigation",
@@ -4215,9 +4477,9 @@
     "china_related": true,
     "risk_level": "P2",
     "matched_companies": [],
-    "fetched_at": "2026-12-14T10:45:44+00:00",
+    "fetched_at": "2026-12-15T08:00:58+00:00",
     "short_url": "https://is.gd/Ttf84m",
-    "feishu_sent_at": "2026-12-14T10:45:46+00:00"
+    "feishu_sent_at": "2026-12-15T08:01:02+00:00"
   },
   {
     "title": "Truck Bed Covers From the People's Republic of China: Countervailing Duty Order",
@@ -4231,9 +4493,9 @@
     "china_related": true,
     "risk_level": "P2",
     "matched_companies": [],
-    "fetched_at": "2026-12-14T10:45:44+00:00",
+    "fetched_at": "2026-12-15T08:00:58+00:00",
     "short_url": "https://is.gd/HmoBhU",
-    "feishu_sent_at": "2026-12-14T10:45:46+00:00"
+    "feishu_sent_at": "2026-12-15T08:01:02+00:00"
   },
   {
     "title": "Certain Hot-Rolled Steel Flat Products From the Republic of Korea: Preliminary Results and Rescission, in Part, of Countervailing Duty Administrative Review; 2024",
@@ -4247,9 +4509,9 @@
     "china_related": false,
     "risk_level": "P2",
     "matched_companies": [],
-    "fetched_at": "2026-12-14T10:45:44+00:00",
+    "fetched_at": "2026-12-15T08:00:58+00:00",
     "short_url": "https://is.gd/HmP5VB",
-    "feishu_sent_at": "2026-12-14T10:45:46+00:00"
+    "feishu_sent_at": "2026-12-15T08:01:02+00:00"
   },
   {
     "title": "Carbon and Certain Alloy Steel Wire Rod From Mexico: Preliminary Results and Partial Rescission of the Antidumping Duty Administrative Review; 2024-2025",
@@ -4263,9 +4525,9 @@
     "china_related": false,
     "risk_level": "P2",
     "matched_companies": [],
-    "fetched_at": "2026-12-14T10:45:44+00:00",
+    "fetched_at": "2026-12-15T08:00:58+00:00",
     "short_url": "https://is.gd/gjRPJq",
-    "feishu_sent_at": "2026-12-14T10:45:46+00:00"
+    "feishu_sent_at": "2026-12-15T08:01:02+00:00"
   },
   {
     "title": "Voluntary Tanker Agreement: Proposed Changes Regarding Vessels Built or Repaired in Countries Subject to a United States Arms Embargo",
@@ -4279,7 +4541,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-14T10:45:44+00:00"
+    "fetched_at": "2026-12-15T08:00:58+00:00"
   },
   {
     "title": "Agency Information Collection Activities; Submission to the Office of Management and Budget; Federal Fish and Wildlife Permit Applications and Reports-Migratory Birds",
@@ -4293,7 +4555,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-14T10:45:44+00:00"
+    "fetched_at": "2026-12-15T08:00:58+00:00"
   },
   {
     "title": "Approval Requirements for Issuance of Payment Stablecoins by Subsidiaries of FDIC-Supervised Insured Depository Institutions and GENIUS Act Requirements and Standards for FDIC-Supervised Permitted Payment Stablecoin Issuers and Insured Depository Institutions",
@@ -4307,7 +4569,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-14T10:45:44+00:00"
+    "fetched_at": "2026-12-15T08:00:58+00:00"
   },
   {
     "title": "Agency Information Collection Activities; Submission to the Office of Management and Budget (OMB) for Review and Approval; Comment Request; Import, End-User, Delivery Verification Certificates and Firearms Entry Clearance Requirements",
@@ -4321,7 +4583,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-14T10:45:44+00:00"
+    "fetched_at": "2026-12-15T08:00:58+00:00"
   },
   {
     "title": "Information Collection Requirement; Defense Federal Acquisition Regulation Supplement (DFARS) Part 247, Transportation and Related Clauses",
@@ -4335,7 +4597,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-14T10:45:44+00:00"
+    "fetched_at": "2026-12-15T08:00:58+00:00"
   },
   {
     "title": "Large Diameter Welded Pipe From Canada: Rescission of Changed Circumstances Review",
@@ -4349,9 +4611,9 @@
     "china_related": false,
     "risk_level": "P2",
     "matched_companies": [],
-    "fetched_at": "2026-12-14T10:45:44+00:00",
+    "fetched_at": "2026-12-15T08:00:58+00:00",
     "short_url": "https://is.gd/oR07rQ",
-    "feishu_sent_at": "2026-12-14T10:45:46+00:00"
+    "feishu_sent_at": "2026-12-15T08:01:02+00:00"
   },
   {
     "title": "Notice of Scope Ruling Applications Filed in Antidumping and Countervailing Duty Proceedings",
