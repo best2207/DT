@@ -1,38 +1,38 @@
 {
-  "updated_at": "2026-12-16T03:45:06+00:00",
+  "updated_at": "2026-12-16T14:55:25+00:00",
   "sources": {
     "federal_register": {
       "ok": true,
-      "count": 23,
-      "checked_at": "2026-12-16T03:44:09+00:00",
-      "seconds": 0.93
+      "count": 39,
+      "checked_at": "2026-12-16T14:54:29+00:00",
+      "seconds": 0.58
     },
     "gdelt": {
       "ok": true,
-      "count": 8,
-      "checked_at": "2026-12-16T03:45:01+00:00",
-      "seconds": 51.89
+      "count": 14,
+      "checked_at": "2026-12-16T14:55:20+00:00",
+      "seconds": 50.37
     },
     "mofcom_cacs": {
       "ok": true,
       "count": 0,
-      "checked_at": "2026-12-16T03:45:03+00:00",
-      "seconds": 2.0
+      "checked_at": "2026-12-16T14:55:22+00:00",
+      "seconds": 1.88
     },
     "rss": {
       "ok": true,
       "count": 0,
-      "checked_at": "2026-12-16T03:45:03+00:00",
+      "checked_at": "2026-12-16T14:55:22+00:00",
       "seconds": 0.0
     }
   },
   "companies_monitored": 0,
-  "events_total": 660,
-  "new_events": 18,
-  "new_alerts": 7,
+  "events_total": 685,
+  "new_events": 25,
+  "new_alerts": 9,
   "pending_alerts": 0,
   "feishu": {
-    "sent": 8,
+    "sent": 16,
     "messages": 1,
     "errors": [],
     "status": "ok"
