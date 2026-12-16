@@ -1,5 +1,19 @@
 [
   {
+    "title": "Lutnick faces Senate over Nvidia scandal with few friends and no plans to apologize",
+    "url": "https://www.kten.com/news/politics/lutnick-faces-senate-over-nvidia-scandal-with-few-friends-and-no-plans-to-apologize/article_3cd0a448-a3a3-5581-a634-2135f1ac410b.html",
+    "published": "20261216T211500Z",
+    "source": "kten.com",
+    "country": "United States",
+    "snippet": "",
+    "type": "news",
+    "id": "a943d1142863d3fb9d3e",
+    "china_related": false,
+    "risk_level": "P3",
+    "matched_companies": [],
+    "fetched_at": "2026-12-16T22:38:57+00:00"
+  },
+  {
     "title": "New York AG probes Nvidia board knowledge of Huang affairs , customer dealings , WSJ reports",
     "url": "https://cyprus-mail.com/2026/12/16/new-york-ag-probes-nvidia-boards-knowledge-of-huang-affairs-customer-dealings-wsj-reports",
     "published": "20261216T073000Z",
@@ -44,6 +58,158 @@
     "fetched_at": "2026-12-16T14:55:22+00:00"
   },
   {
+    "title": " 「 南方日报 」 所谓中国  只卖不买 、 单向挤压  论大错特错",
+    "url": "https://baijiahao.baidu.com/s?id=1884711098710508364",
+    "published": "20261216T073000Z",
+    "source": "baijiahao.baidu.com",
+    "country": "China",
+    "snippet": "",
+    "type": "news",
+    "id": "32d7d10e6ee634fa9d7e",
+    "china_related": true,
+    "risk_level": "P2",
+    "matched_companies": [],
+    "fetched_at": "2026-12-16T22:38:57+00:00",
+    "short_url": "https://is.gd/cHAeJH",
+    "feishu_sent_at": "2026-12-16T22:39:02+00:00"
+  },
+  {
+    "title": "共享中国机遇 实现共同繁荣",
+    "url": "https://china.qianlong.com/2026/1216/8763883.shtml",
+    "published": "20261216T073000Z",
+    "source": "china.qianlong.com",
+    "country": "China",
+    "snippet": "",
+    "type": "news",
+    "id": "997e39670c94257e1a36",
+    "china_related": true,
+    "risk_level": "P2",
+    "matched_companies": [],
+    "fetched_at": "2026-12-16T22:38:57+00:00",
+    "short_url": "https://is.gd/fBQUIH",
+    "feishu_sent_at": "2026-12-16T22:39:02+00:00"
+  },
+  {
+    "title": "Indian textile exporters may see higher orders , capacity utilisation after US trade deal : Report",
+    "url": "http://www.shanghaisun.com/news/279506604/indian-textile-exporters-may-see-higher-orders-capacity-utilisation-after-us-trade-deal-report",
+    "published": "20261216T073000Z",
+    "source": "shanghaisun.com",
+    "country": "China",
+    "snippet": "",
+    "type": "news",
+    "id": "508dde888daeda82d312",
+    "china_related": false,
+    "risk_level": "P3",
+    "matched_companies": [],
+    "fetched_at": "2026-12-16T22:38:57+00:00"
+  },
+  {
+    "title": "Brazil , Canada and Mexico agree to deepen trade ties and fight organized crime",
+    "url": "https://www.manilatimes.net/2026/12/16/world/americas-emea/brazil-canada-and-mexico-agree-to-deepen-trade-ties-and-fight-organized-crime/2491121",
+    "published": "20261216T073000Z",
+    "source": "manilatimes.net",
+    "country": "Philippines",
+    "snippet": "",
+    "type": "news",
+    "id": "d6e98c1bb17e79e40799",
+    "china_related": false,
+    "risk_level": "P3",
+    "matched_companies": [],
+    "fetched_at": "2026-12-16T22:38:57+00:00"
+  },
+  {
+    "title": "  Father of trade deal : CTI thanks PM Modi for India - US trade agreement , projects 10 lakh new jobs",
+    "url": "http://www.indiagazette.com/news/279506606/father-of-trade-deal-cti-thanks-pm-modi-for-india-us-trade-agreement-projects-10-lakh-new-jobs",
+    "published": "20261216T073000Z",
+    "source": "indiagazette.com",
+    "country": "India",
+    "snippet": "",
+    "type": "news",
+    "id": "02cecc1c5d3c5501786c",
+    "china_related": false,
+    "risk_level": "P3",
+    "matched_companies": [],
+    "fetched_at": "2026-12-16T22:38:57+00:00"
+  },
+  {
+    "title": "Trump tells Xi U . S . is willing to export more chips to China : Xinhua",
+    "url": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
+    "published": "20261216T073000Z",
+    "source": "cnbc.com",
+    "country": "United States",
+    "snippet": "",
+    "type": "news",
+    "id": "825bfd4f67e80e36f68c",
+    "china_related": true,
+    "risk_level": "P2",
+    "matched_companies": [],
+    "fetched_at": "2026-12-16T22:38:57+00:00",
+    "short_url": "https://is.gd/GzntDI",
+    "feishu_sent_at": "2026-12-16T22:39:02+00:00"
+  },
+  {
+    "title": "US - China trade tensions : Trump - Xi summits leave tariffs , rare earth disputes unresolved",
+    "url": "https://www.thehindubusinessline.com/news/world/china-gains-upper-hand-in-trade-war-as-trump-xi-diplomacy-yields-few-results/article71821366.ece",
+    "published": "20261216T073000Z",
+    "source": "thehindubusinessline.com",
+    "country": "India",
+    "snippet": "",
+    "type": "news",
+    "id": "9fba4cf9d6ffda16c69f",
+    "china_related": true,
+    "risk_level": "P2",
+    "matched_companies": [],
+    "fetched_at": "2026-12-16T22:38:57+00:00",
+    "short_url": "https://is.gd/k9tUEL",
+    "feishu_sent_at": "2026-12-16T22:39:02+00:00"
+  },
+  {
+    "title": "Китай сохранил преимущество в торговой войне с США :: Новости дня / ВЗГЛЯД",
+    "url": "https://vz.ru/news/2026/12/16/1489599.html",
+    "published": "20261216T073000Z",
+    "source": "vz.ru",
+    "country": "Russia",
+    "snippet": "",
+    "type": "news",
+    "id": "26f2e7ee067287b4e2f6",
+    "china_related": false,
+    "risk_level": "P3",
+    "matched_companies": [],
+    "fetched_at": "2026-12-16T22:38:57+00:00"
+  },
+  {
+    "title": "17 % US tariff to help India gain market share in electrical machinery , pharma : SBI Research",
+    "url": "http://www.asiabulletin.com/news/279506650/17-us-tariff-to-help-india-gain-market-share-in-electrical-machinery-pharma-sbi-research",
+    "published": "20261216T073000Z",
+    "source": "asiabulletin.com",
+    "country": "China",
+    "snippet": "",
+    "type": "news",
+    "id": "0538b58cdc6478785826",
+    "china_related": false,
+    "risk_level": "P2",
+    "matched_companies": [],
+    "fetched_at": "2026-12-16T22:38:57+00:00",
+    "short_url": "https://is.gd/HSeloY",
+    "feishu_sent_at": "2026-12-16T22:39:02+00:00"
+  },
+  {
+    "title": "为世界经济谋增长 ， 为发展繁荣共担当",
+    "url": "https://china.qianlong.com/2026/1216/8763877.shtml",
+    "published": "20261216T073000Z",
+    "source": "china.qianlong.com",
+    "country": "China",
+    "snippet": "",
+    "type": "news",
+    "id": "61e82a296a0ed0e34365",
+    "china_related": true,
+    "risk_level": "P2",
+    "matched_companies": [],
+    "fetched_at": "2026-12-16T22:38:57+00:00",
+    "short_url": "https://is.gd/6Hm7mp",
+    "feishu_sent_at": "2026-12-16T22:39:02+00:00"
+  },
+  {
     "title": "從核武到繪製亞洲敏感海域 輝達AI晶片成中國軍方搶購利器 - 政治圈",
     "url": "https://www.chinatimes.com/realtimenews/20261216002362-260408",
     "published": "20261216T053000Z",
@@ -71,7 +237,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-16T14:55:22+00:00"
+    "fetched_at": "2026-12-16T22:38:57+00:00"
   },
   {
     "title": "Inteligjenca artificiale do të  zgjedhë  presidentin e ardhshëm të SHBA - së",
@@ -159,7 +325,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-16T14:55:22+00:00"
+    "fetched_at": "2026-12-16T22:38:57+00:00"
   },
   {
     "title": "立足百年变局推进高水平对外开放 _ 观点评论 _ 财经 _ 中金在线",
@@ -173,7 +339,77 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-16T14:55:22+00:00"
+    "fetched_at": "2026-12-16T22:38:57+00:00"
+  },
+  {
+    "title": "凝聚合作共识 推动互利共赢 习近平主席重要讲话为二十国集团促进全球增长指引方向 _ 广州日报大洋网",
+    "url": "https://news.dayoo.com/china/202612/16/139997_55034323.htm",
+    "published": "20261216T053000Z",
+    "source": "news.dayoo.com",
+    "country": "China",
+    "snippet": "",
+    "type": "news",
+    "id": "b6dab7e63d5418ff73a9",
+    "china_related": false,
+    "risk_level": "P3",
+    "matched_companies": [],
+    "fetched_at": "2026-12-16T22:38:57+00:00"
+  },
+  {
+    "title": "A step forward | The Shillong Times",
+    "url": "https://theshillongtimes.com/2026/12/16/a-step-forward-2/",
+    "published": "20261216T053000Z",
+    "source": "theshillongtimes.com",
+    "country": "India",
+    "snippet": "",
+    "type": "news",
+    "id": "b213dfc2961a5d8e01ab",
+    "china_related": false,
+    "risk_level": "P3",
+    "matched_companies": [],
+    "fetched_at": "2026-12-16T22:38:57+00:00"
+  },
+  {
+    "title": "Underlying U . S . producer prices rise as energy shock lingers",
+    "url": "https://www.spokesman.com/stories/2026/dec/15/underlying-us-producer-prices-rise-as-energy-shock/",
+    "published": "20261216T053000Z",
+    "source": "spokesman.com",
+    "country": "United States",
+    "snippet": "",
+    "type": "news",
+    "id": "0551c58fbde4d6016717",
+    "china_related": false,
+    "risk_level": "P3",
+    "matched_companies": [],
+    "fetched_at": "2026-12-16T22:38:57+00:00"
+  },
+  {
+    "title": "海南封关一年 三  新  绘就开放自贸港图景",
+    "url": "http://news.cyol.com/gb/news/articles/2026-12/16/content_mOAZVqfYqR.html",
+    "published": "20261216T053000Z",
+    "source": "news.cyol.com",
+    "country": "China",
+    "snippet": "",
+    "type": "news",
+    "id": "35de05281a974d2293fd",
+    "china_related": false,
+    "risk_level": "P3",
+    "matched_companies": [],
+    "fetched_at": "2026-12-16T22:38:57+00:00"
+  },
+  {
+    "title": "합종의 지혜 ,  믹타  에서 찾아야 하는 이유",
+    "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003294825&PAGE_CD=N0002&CMPT_CD=M0117",
+    "published": "20261216T053000Z",
+    "source": "ohmynews.com",
+    "country": "South Korea",
+    "snippet": "",
+    "type": "news",
+    "id": "17a7562e3a15f9c950b6",
+    "china_related": false,
+    "risk_level": "P3",
+    "matched_companies": [],
+    "fetched_at": "2026-12-16T22:38:57+00:00"
   },
   {
     "title": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
@@ -4529,9 +4765,9 @@
     "china_related": false,
     "risk_level": "P2",
     "matched_companies": [],
-    "fetched_at": "2026-12-16T14:55:22+00:00",
+    "fetched_at": "2026-12-16T22:38:57+00:00",
     "short_url": "https://is.gd/0GRTH2",
-    "feishu_sent_at": "2026-12-16T14:55:25+00:00"
+    "feishu_sent_at": "2026-12-16T22:39:02+00:00"
   },
   {
     "title": "Certain Softwood Lumber Products From Canada: Notice of Panel Decision Not in Harmony With Final Affirmative Antidumping Duty Determination Decision; Notice of Amended Final Determination; Notice of Amended Order",
@@ -4545,9 +4781,9 @@
     "china_related": false,
     "risk_level": "P2",
     "matched_companies": [],
-    "fetched_at": "2026-12-16T14:55:22+00:00",
+    "fetched_at": "2026-12-16T22:38:57+00:00",
     "short_url": "https://is.gd/BzZMFG",
-    "feishu_sent_at": "2026-12-16T14:55:25+00:00"
+    "feishu_sent_at": "2026-12-16T22:39:02+00:00"
   },
   {
     "title": "Passenger Vehicle and Light Truck Tires From the Socialist Republic of Vietnam: Final Results of the Countervailing Duty Administrative Review; 2024",
@@ -4561,9 +4797,9 @@
     "china_related": false,
     "risk_level": "P2",
     "matched_companies": [],
-    "fetched_at": "2026-12-16T14:55:22+00:00",
+    "fetched_at": "2026-12-16T22:38:57+00:00",
     "short_url": "https://is.gd/daL7qW",
-    "feishu_sent_at": "2026-12-16T14:55:25+00:00"
+    "feishu_sent_at": "2026-12-16T22:39:02+00:00"
   },
   {
     "title": "Certain Aluminum Foil From the Sultanate of Oman: Preliminary Results of Countervailing Duty Administrative Review; 2024",
@@ -4577,9 +4813,9 @@
     "china_related": false,
     "risk_level": "P2",
     "matched_companies": [],
-    "fetched_at": "2026-12-16T14:55:22+00:00",
+    "fetched_at": "2026-12-16T22:38:57+00:00",
     "short_url": "https://is.gd/qSfL5H",
-    "feishu_sent_at": "2026-12-16T14:55:25+00:00"
+    "feishu_sent_at": "2026-12-16T22:39:02+00:00"
   },
   {
     "title": "Sunshine Act Meetings; Open Commission Meeting Thursday, December 17, 2026",
@@ -4593,7 +4829,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-16T14:55:22+00:00"
+    "fetched_at": "2026-12-16T22:38:57+00:00"
   },
   {
     "title": "Combined Notice of Filings #1",
@@ -4607,7 +4843,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-16T14:55:22+00:00"
+    "fetched_at": "2026-12-16T22:38:57+00:00"
   },
   {
     "title": "Certain Bicycle Trainers and Components Thereof; Notice of a Commission Determination Not To Review an Initial Determination Granting Complainant's Unopposed Motion To Terminate the Investigation Based on Withdrawal of the Complaint; Termination of the Investigation",
@@ -4621,7 +4857,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-16T14:55:22+00:00"
+    "fetched_at": "2026-12-16T22:38:57+00:00"
   },
   {
     "title": "Notice of Request for Public Comments on Section 232 National Security Investigation of Imports of Batteries and Their Derivatives",
@@ -4635,7 +4871,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-16T14:55:22+00:00"
+    "fetched_at": "2026-12-16T22:38:57+00:00"
   },
   {
     "title": "Privacy Act of 1974; System of Records",
@@ -4649,7 +4885,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-16T14:55:22+00:00"
+    "fetched_at": "2026-12-16T22:38:57+00:00"
   },
   {
     "title": "Notice of Determination in the Section 301 Investigation of Acts, Policies, and Practices of Mexico Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
@@ -4663,7 +4899,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-16T14:55:22+00:00"
+    "fetched_at": "2026-12-16T22:38:57+00:00"
   },
   {
     "title": "Notice of Removal of Designated Chinese Military Company",
@@ -4677,9 +4913,9 @@
     "china_related": true,
     "risk_level": "P1",
     "matched_companies": [],
-    "fetched_at": "2026-12-16T14:55:22+00:00",
+    "fetched_at": "2026-12-16T22:38:57+00:00",
     "short_url": "https://is.gd/B2NduF",
-    "feishu_sent_at": "2026-12-16T14:55:25+00:00"
+    "feishu_sent_at": "2026-12-16T22:39:02+00:00"
   },
   {
     "title": "Seamless Carbon and Alloy Steel Standard, Line, and Pressure Pipe From India: Postponement of Preliminary Determination in the Countervailing Duty Investigation",
@@ -4693,9 +4929,9 @@
     "china_related": false,
     "risk_level": "P2",
     "matched_companies": [],
-    "fetched_at": "2026-12-16T14:55:22+00:00",
+    "fetched_at": "2026-12-16T22:38:57+00:00",
     "short_url": "https://is.gd/KfKDdm",
-    "feishu_sent_at": "2026-12-16T14:55:25+00:00"
+    "feishu_sent_at": "2026-12-16T22:39:02+00:00"
   },
   {
     "title": "Circular Welded Carbon-Quality Steel Pipe From the Sultanate of Oman: Preliminary Results of Antidumping Duty Administrative Review; 2024-2025",
@@ -4709,9 +4945,9 @@
     "china_related": false,
     "risk_level": "P2",
     "matched_companies": [],
-    "fetched_at": "2026-12-16T14:55:22+00:00",
+    "fetched_at": "2026-12-16T22:38:57+00:00",
     "short_url": "https://is.gd/cJ87Mh",
-    "feishu_sent_at": "2026-12-16T14:55:25+00:00"
+    "feishu_sent_at": "2026-12-16T22:39:02+00:00"
   },
   {
     "title": "Notice of Receipt of Complaint; Solicitation of Comments Relating to the Public Interest",
@@ -4725,7 +4961,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-16T14:55:22+00:00"
+    "fetched_at": "2026-12-16T22:38:57+00:00"
   },
   {
     "title": "Determination of Trade Surplus in Certain Sugar and Syrup Goods and Sugar-Containing Products of Chile, Morocco, Costa Rica, the Dominican Republic, El Salvador, Guatemala, Honduras, Nicaragua, Peru, Colombia, and Panama",
@@ -4739,9 +4975,9 @@
     "china_related": false,
     "risk_level": "P2",
     "matched_companies": [],
-    "fetched_at": "2026-12-16T14:55:22+00:00",
+    "fetched_at": "2026-12-16T22:38:57+00:00",
     "short_url": "https://is.gd/A69nDc",
-    "feishu_sent_at": "2026-12-16T14:55:25+00:00"
+    "feishu_sent_at": "2026-12-16T22:39:02+00:00"
   },
   {
     "title": "Procedures To Apply for Company-Specific Onshoring Agreements To Obtain Tariff Adjustments for UAS Under Proclamation 11055",
@@ -4755,9 +4991,9 @@
     "china_related": false,
     "risk_level": "P2",
     "matched_companies": [],
-    "fetched_at": "2026-12-16T14:55:22+00:00",
+    "fetched_at": "2026-12-16T22:38:57+00:00",
     "short_url": "https://is.gd/qG3hQS",
-    "feishu_sent_at": "2026-12-16T14:55:25+00:00"
+    "feishu_sent_at": "2026-12-16T22:39:02+00:00"
   },
   {
     "title": "Agency Information Collection Activities; Extension; e-Allegations",
@@ -4771,7 +5007,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-16T14:55:22+00:00"
+    "fetched_at": "2026-12-16T22:38:57+00:00"
   },
   {
     "title": "Combined Notice of Filings #1",
@@ -4785,7 +5021,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-16T14:55:22+00:00"
+    "fetched_at": "2026-12-16T22:38:57+00:00"
   },
   {
     "title": "Combined Notice of Filings",
@@ -4799,7 +5035,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-16T14:55:22+00:00"
+    "fetched_at": "2026-12-16T22:38:57+00:00"
   },
   {
     "title": "Bonneville Power Administration; Notice of Filing",
@@ -4813,7 +5049,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-16T14:55:22+00:00"
+    "fetched_at": "2026-12-16T22:38:57+00:00"
   },
   {
     "title": "Certain Flash-Spun Nonwoven Materials and Products Containing Same; Notice of Final Determination Finding a Violation of Section 337; Issuance of Two General Exclusion Orders and a Cease and Desist Order; Termination of the Investigation",
@@ -4827,9 +5063,9 @@
     "china_related": false,
     "risk_level": "P2",
     "matched_companies": [],
-    "fetched_at": "2026-12-16T14:55:22+00:00",
+    "fetched_at": "2026-12-16T22:38:57+00:00",
     "short_url": "https://is.gd/ZZOarn",
-    "feishu_sent_at": "2026-12-16T14:55:25+00:00"
+    "feishu_sent_at": "2026-12-16T22:39:02+00:00"
   },
   {
     "title": "Rescinding the Requirement for Electronic Logging Device Operator's Manual Located in Commercial Motor Vehicles; Technical Amendment",
@@ -4843,7 +5079,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-16T14:55:22+00:00"
+    "fetched_at": "2026-12-16T22:38:57+00:00"
   },
   {
     "title": "Fees for Commercial Driver's License Information System",
@@ -4857,7 +5093,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-16T14:55:22+00:00"
+    "fetched_at": "2026-12-16T22:38:57+00:00"
   },
   {
     "title": "Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies",
@@ -4871,9 +5107,9 @@
     "china_related": false,
     "risk_level": "P2",
     "matched_companies": [],
-    "fetched_at": "2026-12-16T14:55:22+00:00",
+    "fetched_at": "2026-12-16T22:38:57+00:00",
     "short_url": "https://is.gd/GDmoiH",
-    "feishu_sent_at": "2026-12-16T14:55:25+00:00"
+    "feishu_sent_at": "2026-12-16T22:39:02+00:00"
   },
   {
     "title": "Common Alloy Aluminum Sheet From Bahrain: Final Results of Countervailing Duty Administrative Review; 2024",
@@ -4887,9 +5123,9 @@
     "china_related": false,
     "risk_level": "P2",
     "matched_companies": [],
-    "fetched_at": "2026-12-16T14:55:22+00:00",
+    "fetched_at": "2026-12-16T22:38:57+00:00",
     "short_url": "https://is.gd/CCWYaX",
-    "feishu_sent_at": "2026-12-16T14:55:25+00:00"
+    "feishu_sent_at": "2026-12-16T22:39:02+00:00"
   },
   {
     "title": "Incorporation by Reference; North American Standard Out-of-Service Criteria; Hazardous Materials Safety Permits (2026)",
@@ -4903,7 +5139,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-16T14:55:22+00:00"
+    "fetched_at": "2026-12-16T22:38:57+00:00"
   },
   {
     "title": "Amendments to the Final Rule Regarding the List of Bulk Drug Substances That Can Be Used To Compound Drug Products in Accordance With Section 503A of the Federal Food, Drug, and Cosmetic Act",
@@ -4917,7 +5153,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-16T14:55:22+00:00"
+    "fetched_at": "2026-12-16T22:38:57+00:00"
   },
   {
     "title": "Self-Regulatory Organizations; NYSE American LLC; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Amend Rule 901C",
@@ -4931,7 +5167,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-16T14:55:22+00:00"
+    "fetched_at": "2026-12-16T22:38:57+00:00"
   },
   {
     "title": "Self-Regulatory Organizations; NYSE Arca, Inc.; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Amend Rule 5.12-O",
@@ -4945,7 +5181,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-16T14:55:22+00:00"
+    "fetched_at": "2026-12-16T22:38:57+00:00"
   },
   {
     "title": "Forged Steel Fittings From India and South Korea; Determinations",
