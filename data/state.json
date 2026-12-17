@@ -1,28 +1,28 @@
 {
-  "updated_at": "2026-12-17T02:51:18+00:00",
+  "updated_at": "2026-12-17T09:49:46+00:00",
   "sources": {
     "federal_register": {
       "ok": true,
       "count": 16,
-      "checked_at": "2026-12-17T02:50:23+00:00",
-      "seconds": 1.03
+      "checked_at": "2026-12-17T09:48:52+00:00",
+      "seconds": 1.05
     },
     "gdelt": {
       "ok": true,
       "count": 0,
-      "checked_at": "2026-12-17T02:51:16+00:00",
-      "seconds": 52.3
+      "checked_at": "2026-12-17T09:49:44+00:00",
+      "seconds": 52.74
     },
     "mofcom_cacs": {
       "ok": true,
       "count": 0,
-      "checked_at": "2026-12-17T02:51:16+00:00",
-      "seconds": 0.53
+      "checked_at": "2026-12-17T09:49:45+00:00",
+      "seconds": 0.62
     },
     "rss": {
       "ok": true,
       "count": 0,
-      "checked_at": "2026-12-17T02:51:16+00:00",
+      "checked_at": "2026-12-17T09:49:45+00:00",
       "seconds": 0.0
     }
   },
