@@ -1,28 +1,28 @@
 {
-  "updated_at": "2026-12-22T21:28:48+00:00",
+  "updated_at": "2026-12-23T01:46:47+00:00",
   "sources": {
     "federal_register": {
       "ok": true,
-      "count": 48,
-      "checked_at": "2026-12-22T21:27:53+00:00",
-      "seconds": 0.46
+      "count": 12,
+      "checked_at": "2026-12-23T01:45:52+00:00",
+      "seconds": 0.56
     },
     "gdelt": {
       "ok": true,
       "count": 0,
-      "checked_at": "2026-12-22T21:28:44+00:00",
-      "seconds": 50.6
+      "checked_at": "2026-12-23T01:46:43+00:00",
+      "seconds": 51.77
     },
     "mofcom_cacs": {
       "ok": true,
       "count": 0,
-      "checked_at": "2026-12-22T21:28:46+00:00",
-      "seconds": 2.14
+      "checked_at": "2026-12-23T01:46:45+00:00",
+      "seconds": 1.93
     },
     "rss": {
       "ok": true,
       "count": 0,
-      "checked_at": "2026-12-22T21:28:46+00:00",
+      "checked_at": "2026-12-23T01:46:45+00:00",
       "seconds": 0.0
     }
   },
@@ -32,7 +32,7 @@
   "new_alerts": 0,
   "pending_alerts": 0,
   "feishu": {
-    "sent": 11,
+    "sent": 2,
     "messages": 1,
     "errors": [],
     "status": "ok"
