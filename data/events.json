@@ -1,5 +1,35 @@
 [
   {
+    "title": "年终报道丨2026 ， 世界经济在变局中承压前行",
+    "url": "https://baijiahao.baidu.com/s?id=1885616290503897927",
+    "published": "20261226T063000Z",
+    "source": "baijiahao.baidu.com",
+    "country": "China",
+    "snippet": "",
+    "type": "news",
+    "id": "87547f8649f28b0477f6",
+    "china_related": false,
+    "risk_level": "P3",
+    "matched_companies": [],
+    "fetched_at": "2026-12-26T08:39:39+00:00"
+  },
+  {
+    "title": " （ 年终特稿 ） 一座海岛 ， 成中国开放新前沿",
+    "url": "https://baijiahao.baidu.com/s?id=1885617728885776926",
+    "published": "20261226T063000Z",
+    "source": "baijiahao.baidu.com",
+    "country": "China",
+    "snippet": "",
+    "type": "news",
+    "id": "7e825f11939e79d95e97",
+    "china_related": true,
+    "risk_level": "P2",
+    "matched_companies": [],
+    "fetched_at": "2026-12-26T08:39:39+00:00",
+    "short_url": "https://is.gd/WTId9d",
+    "feishu_sent_at": "2026-12-26T08:39:41+00:00"
+  },
+  {
     "title": "Türkiyenin insansı robotu için tarih verildi ! H01 sahneye çıkıyor ! ",
     "url": "https://www.haber7.com/teknoloji/haber/3687915-turkiyenin-insansi-robotu-icin-tarih-verildi-h01-sahneye-cikiyor",
     "published": "20261225T120000Z",
@@ -11,7 +41,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-25T21:38:34+00:00"
+    "fetched_at": "2026-12-26T08:39:39+00:00"
   },
   {
     "title": "Former Nvidia customer Megaspeed to face criminal charges",
@@ -25,7 +55,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-25T21:38:34+00:00"
+    "fetched_at": "2026-12-26T08:39:39+00:00"
   },
   {
     "title": "  قانون ماتش ، مقاس أمريكي لايناسب الشركاء",
@@ -39,7 +69,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-25T21:38:34+00:00"
+    "fetched_at": "2026-12-26T08:39:39+00:00"
   },
   {
     "title": "India should seek 10 % tariff parity with competing economies under US trade deal : IIFT VC",
@@ -53,9 +83,9 @@
     "china_related": false,
     "risk_level": "P2",
     "matched_companies": [],
-    "fetched_at": "2026-12-25T21:38:34+00:00",
+    "fetched_at": "2026-12-26T08:39:39+00:00",
     "short_url": "https://is.gd/5mdjxv",
-    "feishu_sent_at": "2026-12-25T21:38:37+00:00"
+    "feishu_sent_at": "2026-12-26T08:39:41+00:00"
   },
   {
     "title": "Η Κίνα απειλεί με αντίποινα τις ΗΠΑ για τα μικροτσίπ – Η απόφαση Τραμπ δοκιμάζει την εμπορική εκεχειρία",
@@ -69,7 +99,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-25T21:38:34+00:00"
+    "fetched_at": "2026-12-26T08:39:39+00:00"
   },
   {
     "title": "上海 ： 百年砥砺辟新天 ， 勇立潮头敢为先",
@@ -83,7 +113,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-25T21:38:34+00:00"
+    "fetched_at": "2026-12-26T08:39:39+00:00"
   },
   {
     "title": "এআই চিপ রপ্তানি নিয়ন্ত্রণ বিলে সই করবেন ট্রাম্প , পাল্টা ব্যবস্থার হুঁশিয়ারি চীনের",
@@ -97,7 +127,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-25T21:38:34+00:00"
+    "fetched_at": "2026-12-26T08:39:39+00:00"
   },
   {
     "title": "Why Micro Center asked Nvidia Vice President Sunny Madra to sign no - export pledge while buying graphic card",
@@ -111,7 +141,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-25T21:38:34+00:00"
+    "fetched_at": "2026-12-26T08:39:39+00:00"
   },
   {
     "title": "牢记嘱托 感恩奋进｜县域千帆竞 ， 江阴锚定  最前列  ",
@@ -125,7 +155,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-25T21:38:34+00:00"
+    "fetched_at": "2026-12-26T08:39:39+00:00"
   },
   {
     "title": "专访韩国学者姜昊求 ： 中国经济实现了  两次跳跃  ",
@@ -139,9 +169,9 @@
     "china_related": true,
     "risk_level": "P2",
     "matched_companies": [],
-    "fetched_at": "2026-12-25T21:38:34+00:00",
+    "fetched_at": "2026-12-26T08:39:39+00:00",
     "short_url": "https://is.gd/ce2yLX",
-    "feishu_sent_at": "2026-12-25T21:38:37+00:00"
+    "feishu_sent_at": "2026-12-26T08:39:41+00:00"
   },
   {
     "title": "上海 ： 百年砥砺辟新天 ， 勇立潮头敢为先",
@@ -155,7 +185,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-25T21:38:34+00:00"
+    "fetched_at": "2026-12-26T08:39:39+00:00"
   },
   {
     "title": "看中国｜上海 ： 百年砥砺辟新天 ， 勇立潮头敢为先",
@@ -169,9 +199,9 @@
     "china_related": true,
     "risk_level": "P2",
     "matched_companies": [],
-    "fetched_at": "2026-12-25T21:38:34+00:00",
+    "fetched_at": "2026-12-26T08:39:39+00:00",
     "short_url": "https://is.gd/kQdk4o",
-    "feishu_sent_at": "2026-12-25T21:38:37+00:00"
+    "feishu_sent_at": "2026-12-26T08:39:41+00:00"
   },
   {
     "title": "Jensen Huang promises changes at Nvidia will help it keep better track of where its chips go",
@@ -5383,7 +5413,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-26T01:48:28+00:00"
+    "fetched_at": "2026-12-26T08:39:39+00:00"
   },
   {
     "title": "Notice of Receipt of Complaint; Solicitation of Comments Relating to the Public Interest",
@@ -5397,7 +5427,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-26T01:48:28+00:00"
+    "fetched_at": "2026-12-26T08:39:39+00:00"
   },
   {
     "title": "Certain Beverage Brewing Products and Components Thereof; Notice of Commission Determination Not To Review an Initial Determination Terminating the Investigation in Its Entirety Based on Withdrawal of the Complaint; Termination of the Investigation",
@@ -5411,7 +5441,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-26T01:48:28+00:00"
+    "fetched_at": "2026-12-26T08:39:39+00:00"
   },
   {
     "title": "Aluminum Lithographic Printing Plates From the People's Republic of China: Preliminary Results of Antidumping Duty Administrative Review; 2024-2025",
@@ -5425,9 +5455,9 @@
     "china_related": true,
     "risk_level": "P2",
     "matched_companies": [],
-    "fetched_at": "2026-12-26T01:48:28+00:00",
+    "fetched_at": "2026-12-26T08:39:39+00:00",
     "short_url": "https://is.gd/cNoJgL",
-    "feishu_sent_at": "2026-12-26T01:48:30+00:00"
+    "feishu_sent_at": "2026-12-26T08:39:41+00:00"
   },
   {
     "title": "Certain Aluminum Foil From the Republic of Türkiye: Preliminary Results of Countervailing Duty Administrative Review; 2024",
@@ -5441,9 +5471,9 @@
     "china_related": false,
     "risk_level": "P2",
     "matched_companies": [],
-    "fetched_at": "2026-12-26T01:48:28+00:00",
+    "fetched_at": "2026-12-26T08:39:39+00:00",
     "short_url": "https://is.gd/rfestb",
-    "feishu_sent_at": "2026-12-26T01:48:30+00:00"
+    "feishu_sent_at": "2026-12-26T08:39:41+00:00"
   },
   {
     "title": "Crystalline Silicon Photovoltaic Cells, Whether or Not Assembled into Modules, From the People's Republic of China: Final Results and Rescission, in Part, of Antidumping Duty Administrative Review; 2023-2024",
@@ -5457,9 +5487,9 @@
     "china_related": true,
     "risk_level": "P2",
     "matched_companies": [],
-    "fetched_at": "2026-12-26T01:48:28+00:00",
+    "fetched_at": "2026-12-26T08:39:39+00:00",
     "short_url": "https://is.gd/4b9Mbt",
-    "feishu_sent_at": "2026-12-26T01:48:30+00:00"
+    "feishu_sent_at": "2026-12-26T08:39:41+00:00"
   },
   {
     "title": "Forged Steel Fluid End Blocks From Germany: Notice of Court Decision Not in Harmony With the Final Determination of Antidumping Investigation; Notice of Amended Final Determination; Notice of Amended Order",
@@ -5473,9 +5503,9 @@
     "china_related": false,
     "risk_level": "P2",
     "matched_companies": [],
-    "fetched_at": "2026-12-26T01:48:28+00:00",
+    "fetched_at": "2026-12-26T08:39:39+00:00",
     "short_url": "https://is.gd/oSREsM",
-    "feishu_sent_at": "2026-12-26T01:48:30+00:00"
+    "feishu_sent_at": "2026-12-26T08:39:41+00:00"
   },
   {
     "title": "United States-Mexico-Canada Agreement (USMCA), Article 10.12: Binational Panel Review: Notice of Request for Panel Review",
@@ -5489,9 +5519,9 @@
     "china_related": false,
     "risk_level": "P2",
     "matched_companies": [],
-    "fetched_at": "2026-12-26T01:48:28+00:00",
+    "fetched_at": "2026-12-26T08:39:39+00:00",
     "short_url": "https://is.gd/DefFyb",
-    "feishu_sent_at": "2026-12-26T01:48:30+00:00"
+    "feishu_sent_at": "2026-12-26T08:39:41+00:00"
   },
   {
     "title": "Schedule of Application Fees",
@@ -5505,7 +5535,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-26T01:48:28+00:00"
+    "fetched_at": "2026-12-26T08:39:39+00:00"
   },
   {
     "title": "Combined Notice of Filings #1",
@@ -5519,7 +5549,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-26T01:48:28+00:00"
+    "fetched_at": "2026-12-26T08:39:39+00:00"
   },
   {
     "title": "Combined Notice of Filings",
@@ -5533,7 +5563,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-26T01:48:28+00:00"
+    "fetched_at": "2026-12-26T08:39:39+00:00"
   },
   {
     "title": "Determination Regarding Price-Based Beef Safeguard Under the U.S.-Australia Free Trade Agreement",
@@ -5547,9 +5577,9 @@
     "china_related": false,
     "risk_level": "P2",
     "matched_companies": [],
-    "fetched_at": "2026-12-26T01:48:28+00:00",
+    "fetched_at": "2026-12-26T08:39:39+00:00",
     "short_url": "https://is.gd/Twn9zA",
-    "feishu_sent_at": "2026-12-26T01:48:30+00:00"
+    "feishu_sent_at": "2026-12-26T08:39:41+00:00"
   },
   {
     "title": "Hazardous Materials: Harmonization With International Standards",
@@ -5563,7 +5593,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-26T01:48:28+00:00"
+    "fetched_at": "2026-12-26T08:39:39+00:00"
   },
   {
     "title": "Additional Controlled Negative Pressure REDON Fit Testing Protocol: Respiratory Protection Standard",
@@ -5577,7 +5607,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-26T01:48:28+00:00"
+    "fetched_at": "2026-12-26T08:39:39+00:00"
   },
   {
     "title": "Order Under Consumer Product Safety Act Section 15(c)(1), 15 U.S.C. 2064(c)(1)",
@@ -5591,7 +5621,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-26T01:48:28+00:00"
+    "fetched_at": "2026-12-26T08:39:39+00:00"
   },
   {
     "title": "Combined Notice of Filings #1",
