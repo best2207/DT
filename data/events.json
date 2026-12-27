@@ -1,5 +1,53 @@
 [
   {
+    "title": "China trade built on mutual benefits , not zero - sum games -- China Economic Net",
+    "url": "http://en.ce.cn/main/latest/202612/t20261227_3343427.shtml",
+    "published": "20261227T020000Z",
+    "source": "en.ce.cn",
+    "country": "China",
+    "snippet": "",
+    "type": "news",
+    "id": "de18b092ffec770335de",
+    "china_related": true,
+    "risk_level": "P2",
+    "matched_companies": [],
+    "fetched_at": "2026-12-27T02:35:13+00:00",
+    "short_url": "https://is.gd/4K7dwP",
+    "feishu_sent_at": "2026-12-27T02:35:15+00:00"
+  },
+  {
+    "title": "100 % 还是0 %？ 这道关税题加拿大还没写答案",
+    "url": "https://finance.sina.com.cn/stock/2026-12-27/doc-inkfpnmh6135122.shtml",
+    "published": "20261227T020000Z",
+    "source": "finance.sina.com.cn",
+    "country": "China",
+    "snippet": "",
+    "type": "news",
+    "id": "f9e6b0ac0f30ada15369",
+    "china_related": false,
+    "risk_level": "P2",
+    "matched_companies": [],
+    "fetched_at": "2026-12-27T02:35:13+00:00",
+    "short_url": "https://is.gd/pc6llK",
+    "feishu_sent_at": "2026-12-27T02:35:15+00:00"
+  },
+  {
+    "title": "时政微观察丨2026 ， 中国经济稳健前行",
+    "url": "https://baijiahao.baidu.com/s?id=1885509284915316340",
+    "published": "20261226T230000Z",
+    "source": "baijiahao.baidu.com",
+    "country": "China",
+    "snippet": "",
+    "type": "news",
+    "id": "363ea6fc556a1bb5e3d5",
+    "china_related": true,
+    "risk_level": "P2",
+    "matched_companies": [],
+    "fetched_at": "2026-12-27T02:35:13+00:00",
+    "short_url": "https://is.gd/6QjMJB",
+    "feishu_sent_at": "2026-12-27T02:35:15+00:00"
+  },
+  {
     "title": "年终报道丨2026 ， 世界经济在变局中承压前行",
     "url": "https://baijiahao.baidu.com/s?id=1885616290503897927",
     "published": "20261226T063000Z",
@@ -11,7 +59,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-26T08:39:39+00:00"
+    "fetched_at": "2026-12-27T02:35:13+00:00"
   },
   {
     "title": " （ 年终特稿 ） 一座海岛 ， 成中国开放新前沿",
@@ -5413,7 +5461,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-26T23:02:26+00:00"
+    "fetched_at": "2026-12-27T02:35:13+00:00"
   },
   {
     "title": "Notice of Receipt of Complaint; Solicitation of Comments Relating to the Public Interest",
@@ -5427,7 +5475,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-26T23:02:26+00:00"
+    "fetched_at": "2026-12-27T02:35:13+00:00"
   },
   {
     "title": "Certain Beverage Brewing Products and Components Thereof; Notice of Commission Determination Not To Review an Initial Determination Terminating the Investigation in Its Entirety Based on Withdrawal of the Complaint; Termination of the Investigation",
@@ -5441,7 +5489,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-26T23:02:26+00:00"
+    "fetched_at": "2026-12-27T02:35:13+00:00"
   },
   {
     "title": "Aluminum Lithographic Printing Plates From the People's Republic of China: Preliminary Results of Antidumping Duty Administrative Review; 2024-2025",
@@ -5455,9 +5503,9 @@
     "china_related": true,
     "risk_level": "P2",
     "matched_companies": [],
-    "fetched_at": "2026-12-26T23:02:26+00:00",
+    "fetched_at": "2026-12-27T02:35:13+00:00",
     "short_url": "https://is.gd/cNoJgL",
-    "feishu_sent_at": "2026-12-26T23:02:29+00:00"
+    "feishu_sent_at": "2026-12-27T02:35:15+00:00"
   },
   {
     "title": "Certain Aluminum Foil From the Republic of Türkiye: Preliminary Results of Countervailing Duty Administrative Review; 2024",
@@ -5471,9 +5519,9 @@
     "china_related": false,
     "risk_level": "P2",
     "matched_companies": [],
-    "fetched_at": "2026-12-26T23:02:26+00:00",
+    "fetched_at": "2026-12-27T02:35:13+00:00",
     "short_url": "https://is.gd/rfestb",
-    "feishu_sent_at": "2026-12-26T23:02:29+00:00"
+    "feishu_sent_at": "2026-12-27T02:35:15+00:00"
   },
   {
     "title": "Crystalline Silicon Photovoltaic Cells, Whether or Not Assembled into Modules, From the People's Republic of China: Final Results and Rescission, in Part, of Antidumping Duty Administrative Review; 2023-2024",
@@ -5487,9 +5535,9 @@
     "china_related": true,
     "risk_level": "P2",
     "matched_companies": [],
-    "fetched_at": "2026-12-26T23:02:26+00:00",
+    "fetched_at": "2026-12-27T02:35:13+00:00",
     "short_url": "https://is.gd/4b9Mbt",
-    "feishu_sent_at": "2026-12-26T23:02:29+00:00"
+    "feishu_sent_at": "2026-12-27T02:35:15+00:00"
   },
   {
     "title": "Forged Steel Fluid End Blocks From Germany: Notice of Court Decision Not in Harmony With the Final Determination of Antidumping Investigation; Notice of Amended Final Determination; Notice of Amended Order",
@@ -5503,9 +5551,9 @@
     "china_related": false,
     "risk_level": "P2",
     "matched_companies": [],
-    "fetched_at": "2026-12-26T23:02:26+00:00",
+    "fetched_at": "2026-12-27T02:35:13+00:00",
     "short_url": "https://is.gd/oSREsM",
-    "feishu_sent_at": "2026-12-26T23:02:29+00:00"
+    "feishu_sent_at": "2026-12-27T02:35:15+00:00"
   },
   {
     "title": "United States-Mexico-Canada Agreement (USMCA), Article 10.12: Binational Panel Review: Notice of Request for Panel Review",
@@ -5519,9 +5567,9 @@
     "china_related": false,
     "risk_level": "P2",
     "matched_companies": [],
-    "fetched_at": "2026-12-26T23:02:26+00:00",
+    "fetched_at": "2026-12-27T02:35:13+00:00",
     "short_url": "https://is.gd/DefFyb",
-    "feishu_sent_at": "2026-12-26T23:02:29+00:00"
+    "feishu_sent_at": "2026-12-27T02:35:15+00:00"
   },
   {
     "title": "Schedule of Application Fees",
@@ -5535,7 +5583,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-26T23:02:26+00:00"
+    "fetched_at": "2026-12-27T02:35:13+00:00"
   },
   {
     "title": "Combined Notice of Filings #1",
@@ -5549,7 +5597,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-26T23:02:26+00:00"
+    "fetched_at": "2026-12-27T02:35:13+00:00"
   },
   {
     "title": "Combined Notice of Filings",
@@ -5563,7 +5611,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-26T23:02:26+00:00"
+    "fetched_at": "2026-12-27T02:35:13+00:00"
   },
   {
     "title": "Determination Regarding Price-Based Beef Safeguard Under the U.S.-Australia Free Trade Agreement",
@@ -5577,9 +5625,9 @@
     "china_related": false,
     "risk_level": "P2",
     "matched_companies": [],
-    "fetched_at": "2026-12-26T23:02:26+00:00",
+    "fetched_at": "2026-12-27T02:35:13+00:00",
     "short_url": "https://is.gd/Twn9zA",
-    "feishu_sent_at": "2026-12-26T23:02:29+00:00"
+    "feishu_sent_at": "2026-12-27T02:35:15+00:00"
   },
   {
     "title": "Hazardous Materials: Harmonization With International Standards",
@@ -5593,7 +5641,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-26T23:02:26+00:00"
+    "fetched_at": "2026-12-27T02:35:13+00:00"
   },
   {
     "title": "Additional Controlled Negative Pressure REDON Fit Testing Protocol: Respiratory Protection Standard",
@@ -5607,7 +5655,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-26T23:02:26+00:00"
+    "fetched_at": "2026-12-27T02:35:13+00:00"
   },
   {
     "title": "Order Under Consumer Product Safety Act Section 15(c)(1), 15 U.S.C. 2064(c)(1)",
@@ -5621,7 +5669,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-26T23:02:26+00:00"
+    "fetched_at": "2026-12-27T02:35:13+00:00"
   },
   {
     "title": "Combined Notice of Filings #1",
