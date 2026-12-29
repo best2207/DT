@@ -1,5 +1,297 @@
 [
   {
+    "title": "Mongolia enthrones an 11 - year - old boy as its new spiritual leader",
+    "url": "https://isp.netscape.com:443/news/world/story/0001/20261229/4fc12cee3e64941ac0de39ee17a47a57",
+    "published": "20261229T093000Z",
+    "source": "isp.netscape.com",
+    "country": "United States",
+    "snippet": "",
+    "type": "news",
+    "id": "ea9ac479195ce85ccff8",
+    "china_related": false,
+    "risk_level": "P3",
+    "matched_companies": [],
+    "fetched_at": "2026-12-29T10:02:44+00:00"
+  },
+  {
+    "title": "Wu Gang : China is ready to take resolute countermeasures against US tech restrictions – INTERVIEW",
+    "url": "https://news.az/news/wu-gang-china-is-ready-to-take-resolute-countermeasures-against-us-tech-restrictions-interview",
+    "published": "20261229T093000Z",
+    "source": "news.az",
+    "country": "Azerbaijan",
+    "snippet": "",
+    "type": "news",
+    "id": "085c95262134641e83d3",
+    "china_related": true,
+    "risk_level": "P2",
+    "matched_companies": [],
+    "fetched_at": "2026-12-29T10:02:44+00:00",
+    "short_url": "https://is.gd/nmwibu",
+    "feishu_sent_at": "2026-12-29T10:02:47+00:00"
+  },
+  {
+    "title": "Taiwan pushes back against Trump repeated suggestions the island is part of China",
+    "url": "https://isp.netscape.com:443/pf/story/0001/20261229/473b93072343e4cb53fab243d1a4800e",
+    "published": "20261229T093000Z",
+    "source": "isp.netscape.com",
+    "country": "United States",
+    "snippet": "",
+    "type": "news",
+    "id": "65e69b9261b9979b41ba",
+    "china_related": true,
+    "risk_level": "P2",
+    "matched_companies": [],
+    "fetched_at": "2026-12-29T10:02:44+00:00",
+    "short_url": "https://is.gd/8OuW5H",
+    "feishu_sent_at": "2026-12-29T10:02:47+00:00"
+  },
+  {
+    "title": "王毅 ： 2026年是中美关系史上具有历史性 、 标志性的年份",
+    "url": "https://www.163.com/dy/article/LFB487PQ0534A4SC.html",
+    "published": "20261229T093000Z",
+    "source": "163.com",
+    "country": "China",
+    "snippet": "",
+    "type": "news",
+    "id": "f7fa7845e78f05a49c76",
+    "china_related": false,
+    "risk_level": "P3",
+    "matched_companies": [],
+    "fetched_at": "2026-12-29T10:02:44+00:00"
+  },
+  {
+    "title": "Mongolia new spiritual leader enthroned at the age of 11",
+    "url": "https://www.hampshirechronicle.co.uk/news/national/26850658.mongolias-new-spiritual-leader-enthroned-age-11/",
+    "published": "20261229T093000Z",
+    "source": "hampshirechronicle.co.uk",
+    "country": "United Kingdom",
+    "snippet": "",
+    "type": "news",
+    "id": "5b39376157cbafe9d370",
+    "china_related": false,
+    "risk_level": "P3",
+    "matched_companies": [],
+    "fetched_at": "2026-12-29T10:02:44+00:00"
+  },
+  {
+    "title": "Taiwan pushes back against Trump repeated suggestions the island is part of China",
+    "url": "https://isp.netscape.com:443/news/world/story/0001/20261229/473b93072343e4cb53fab243d1a4800e",
+    "published": "20261229T093000Z",
+    "source": "isp.netscape.com",
+    "country": "United States",
+    "snippet": "",
+    "type": "news",
+    "id": "178c8f06da492da62439",
+    "china_related": true,
+    "risk_level": "P2",
+    "matched_companies": [],
+    "fetched_at": "2026-12-29T10:02:44+00:00",
+    "short_url": "https://is.gd/svtOG5",
+    "feishu_sent_at": "2026-12-29T10:02:47+00:00"
+  },
+  {
+    "title": "Mongolia enthrones an 11 - year - old boy as its new spiritual leader",
+    "url": "https://www.newsday.com/news/nation/mongolia-buddhist-tibetan-spiritual-leader-bogd-r40291",
+    "published": "20261229T093000Z",
+    "source": "newsday.com",
+    "country": "United States",
+    "snippet": "",
+    "type": "news",
+    "id": "8559d6c2a7aeea13ffdb",
+    "china_related": false,
+    "risk_level": "P3",
+    "matched_companies": [],
+    "fetched_at": "2026-12-29T10:02:44+00:00"
+  },
+  {
+    "title": "Taiwan pushes back against Trump repeated suggestions the island is part of China",
+    "url": "https://www.newsday.com/news/nation/taiwan-us-china-trump-remarks-ai-semiconductor-s83551",
+    "published": "20261229T093000Z",
+    "source": "newsday.com",
+    "country": "United States",
+    "snippet": "",
+    "type": "news",
+    "id": "5ef02ef9026318e1663f",
+    "china_related": true,
+    "risk_level": "P2",
+    "matched_companies": [],
+    "fetched_at": "2026-12-29T10:02:44+00:00",
+    "short_url": "https://is.gd/yKZBAY",
+    "feishu_sent_at": "2026-12-29T10:02:47+00:00"
+  },
+  {
+    "title": "Mongolia new spiritual leader enthroned at the age of 11",
+    "url": "https://www.borehamwoodtimes.co.uk/news/national/26850658.mongolias-new-spiritual-leader-enthroned-age-11/",
+    "published": "20261229T093000Z",
+    "source": "borehamwoodtimes.co.uk",
+    "country": "United Kingdom",
+    "snippet": "",
+    "type": "news",
+    "id": "6174f1439abd8208efbd",
+    "china_related": false,
+    "risk_level": "P3",
+    "matched_companies": [],
+    "fetched_at": "2026-12-29T10:02:44+00:00"
+  },
+  {
+    "title": "Mongolia new spiritual leader enthroned at the age of 11",
+    "url": "https://www.gazette-news.co.uk/news/national/26850658.mongolias-new-spiritual-leader-enthroned-age-11/",
+    "published": "20261229T093000Z",
+    "source": "gazette-news.co.uk",
+    "country": "United Kingdom",
+    "snippet": "",
+    "type": "news",
+    "id": "0d74ba9a5cf9eb66e94f",
+    "china_related": false,
+    "risk_level": "P3",
+    "matched_companies": [],
+    "fetched_at": "2026-12-29T10:02:44+00:00"
+  },
+  {
+    "title": "Mongolia enthrones an 11 - year - old boy as its new spiritual leader",
+    "url": "https://www.wsls.com/news/world/2026/12/29/mongolia-enthrones-an-11-year-old-boy-as-its-new-spiritual-leader/",
+    "published": "20261229T091500Z",
+    "source": "wsls.com",
+    "country": "United States",
+    "snippet": "",
+    "type": "news",
+    "id": "2193283983b258dcd617",
+    "china_related": false,
+    "risk_level": "P3",
+    "matched_companies": [],
+    "fetched_at": "2026-12-29T10:02:44+00:00"
+  },
+  {
+    "title": "2027年资产怎么配置 ？ 宁波银行策略会 ： 先守住确定性 ， 再谈收益弹性 _ 东方财富网",
+    "url": "https://finance.eastmoney.com/a/202612293966808773.html",
+    "published": "20261229T091500Z",
+    "source": "finance.eastmoney.com",
+    "country": "China",
+    "snippet": "",
+    "type": "news",
+    "id": "98439708df68eb5a5732",
+    "china_related": false,
+    "risk_level": "P3",
+    "matched_companies": [],
+    "fetched_at": "2026-12-29T10:02:44+00:00"
+  },
+  {
+    "title": "星城地智 基于全市钻孔数据的智能地质评价｜公共数据  跑起来  示范场景之七",
+    "url": "https://baijiahao.baidu.com/s?id=1885896377553440061",
+    "published": "20261229T091500Z",
+    "source": "baijiahao.baidu.com",
+    "country": "China",
+    "snippet": "",
+    "type": "news",
+    "id": "7af3ef0a06f56fe7b54e",
+    "china_related": false,
+    "risk_level": "P3",
+    "matched_companies": [],
+    "fetched_at": "2026-12-29T10:02:44+00:00"
+  },
+  {
+    "title": "Taiwan pushes back against Trump repeated suggestions the island is part of China",
+    "url": "https://www.wsls.com/business/2026/12/29/taiwan-pushes-back-against-trumps-repeated-suggestions-the-island-is-part-of-china/",
+    "published": "20261229T091500Z",
+    "source": "wsls.com",
+    "country": "United States",
+    "snippet": "",
+    "type": "news",
+    "id": "934297287c13e18a18c6",
+    "china_related": true,
+    "risk_level": "P2",
+    "matched_companies": [],
+    "fetched_at": "2026-12-29T10:02:44+00:00",
+    "short_url": "https://is.gd/MzI5hO",
+    "feishu_sent_at": "2026-12-29T10:02:47+00:00"
+  },
+  {
+    "title": "Taiwan pushes back against Trump repeated suggestions the island is part of China – Winnipeg Free Press",
+    "url": "https://www.winnipegfreepress.com/business/2026/12/29/taiwan-pushes-back-against-trumps-repeated-suggestions-the-island-is-part-of-china",
+    "published": "20261229T091500Z",
+    "source": "winnipegfreepress.com",
+    "country": "Canada",
+    "snippet": "",
+    "type": "news",
+    "id": "327244e7219a66b4df43",
+    "china_related": true,
+    "risk_level": "P2",
+    "matched_companies": [],
+    "fetched_at": "2026-12-29T10:02:44+00:00",
+    "short_url": "https://is.gd/pr3JrM",
+    "feishu_sent_at": "2026-12-29T10:02:47+00:00"
+  },
+  {
+    "title": "全球第五个7亿吨港口 ， 广州港今年出口超120万辆汽车 _ 东方财富网",
+    "url": "https://finance.eastmoney.com/a/202612293966794124.html",
+    "published": "20261229T091500Z",
+    "source": "finance.eastmoney.com",
+    "country": "China",
+    "snippet": "",
+    "type": "news",
+    "id": "641cd2006f726573a169",
+    "china_related": false,
+    "risk_level": "P3",
+    "matched_companies": [],
+    "fetched_at": "2026-12-29T10:02:44+00:00"
+  },
+  {
+    "title": "Mongolia enthrones an 11 - year - old boy as its new spiritual leader",
+    "url": "https://www.asiaone.com:443/asia/mongolia-enthrones-11-year-old-boy-its-new-spiritual-leader",
+    "published": "20261229T091500Z",
+    "source": "asiaone.com",
+    "country": "Singapore",
+    "snippet": "",
+    "type": "news",
+    "id": "a6fbfa5271ac9f3d8508",
+    "china_related": false,
+    "risk_level": "P3",
+    "matched_companies": [],
+    "fetched_at": "2026-12-29T10:02:44+00:00"
+  },
+  {
+    "title": "持股从80 % 升至100 %， 云门酒业全资控股深圳酱酒公司 - 半岛网",
+    "url": "http://news.bandao.cn/a/1798529661549130722.html",
+    "published": "20261229T090000Z",
+    "source": "news.bandao.cn",
+    "country": "China",
+    "snippet": "",
+    "type": "news",
+    "id": "fe0702bd4c9a1f9e08c9",
+    "china_related": false,
+    "risk_level": "P3",
+    "matched_companies": [],
+    "fetched_at": "2026-12-29T10:02:44+00:00"
+  },
+  {
+    "title": "Mongolia enthrones an 11 - year - old boy as its new spiritual leader",
+    "url": "https://www.ksat.com/news/world/2026/12/29/mongolia-enthrones-an-11-year-old-boy-as-its-new-spiritual-leader/",
+    "published": "20261229T090000Z",
+    "source": "ksat.com",
+    "country": "United States",
+    "snippet": "",
+    "type": "news",
+    "id": "2b36a2185b2fc49cb141",
+    "china_related": false,
+    "risk_level": "P3",
+    "matched_companies": [],
+    "fetched_at": "2026-12-29T10:02:44+00:00"
+  },
+  {
+    "title": "Mongolia enthrones an 11 - year - old boy as its new spiritual leader",
+    "url": "http://www.gazettextra.com/news/nation_world/mongolia-enthrones-an-11-year-old-boy-as-its-new-spiritual-leader/article_013a0cd3-f94a-5957-9872-8e0c44d17033.html",
+    "published": "20261229T090000Z",
+    "source": "gazettextra.com",
+    "country": "United States",
+    "snippet": "",
+    "type": "news",
+    "id": "291cd62347f6902e2edc",
+    "china_related": false,
+    "risk_level": "P3",
+    "matched_companies": [],
+    "fetched_at": "2026-12-29T10:02:44+00:00"
+  },
+  {
     "title": "特朗普想了个中美双赢的办法 真按他的主意办 一些国家要倒大霉",
     "url": "https://www.vava8.com/index.php?app=index&act=view&id=215605",
     "published": "20261227T203000Z",
@@ -6175,7 +6467,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-29T02:25:04+00:00"
+    "fetched_at": "2026-12-29T10:02:44+00:00"
   },
   {
     "title": "Notice of Receipt of Complaint; Solicitation of Comments Relating to the Public Interest",
@@ -6189,7 +6481,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-29T02:25:04+00:00"
+    "fetched_at": "2026-12-29T10:02:44+00:00"
   },
   {
     "title": "Certain Beverage Brewing Products and Components Thereof; Notice of Commission Determination Not To Review an Initial Determination Terminating the Investigation in Its Entirety Based on Withdrawal of the Complaint; Termination of the Investigation",
@@ -6203,7 +6495,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-29T02:25:04+00:00"
+    "fetched_at": "2026-12-29T10:02:44+00:00"
   },
   {
     "title": "Aluminum Lithographic Printing Plates From the People's Republic of China: Preliminary Results of Antidumping Duty Administrative Review; 2024-2025",
@@ -6217,9 +6509,9 @@
     "china_related": true,
     "risk_level": "P2",
     "matched_companies": [],
-    "fetched_at": "2026-12-29T02:25:04+00:00",
+    "fetched_at": "2026-12-29T10:02:44+00:00",
     "short_url": "https://is.gd/cNoJgL",
-    "feishu_sent_at": "2026-12-29T02:25:06+00:00"
+    "feishu_sent_at": "2026-12-29T10:02:47+00:00"
   },
   {
     "title": "Certain Aluminum Foil From the Republic of Türkiye: Preliminary Results of Countervailing Duty Administrative Review; 2024",
@@ -6233,9 +6525,9 @@
     "china_related": false,
     "risk_level": "P2",
     "matched_companies": [],
-    "fetched_at": "2026-12-29T02:25:04+00:00",
+    "fetched_at": "2026-12-29T10:02:44+00:00",
     "short_url": "https://is.gd/rfestb",
-    "feishu_sent_at": "2026-12-29T02:25:06+00:00"
+    "feishu_sent_at": "2026-12-29T10:02:47+00:00"
   },
   {
     "title": "Crystalline Silicon Photovoltaic Cells, Whether or Not Assembled into Modules, From the People's Republic of China: Final Results and Rescission, in Part, of Antidumping Duty Administrative Review; 2023-2024",
@@ -6249,9 +6541,9 @@
     "china_related": true,
     "risk_level": "P2",
     "matched_companies": [],
-    "fetched_at": "2026-12-29T02:25:04+00:00",
+    "fetched_at": "2026-12-29T10:02:44+00:00",
     "short_url": "https://is.gd/4b9Mbt",
-    "feishu_sent_at": "2026-12-29T02:25:06+00:00"
+    "feishu_sent_at": "2026-12-29T10:02:47+00:00"
   },
   {
     "title": "Forged Steel Fluid End Blocks From Germany: Notice of Court Decision Not in Harmony With the Final Determination of Antidumping Investigation; Notice of Amended Final Determination; Notice of Amended Order",
@@ -6265,9 +6557,9 @@
     "china_related": false,
     "risk_level": "P2",
     "matched_companies": [],
-    "fetched_at": "2026-12-29T02:25:04+00:00",
+    "fetched_at": "2026-12-29T10:02:44+00:00",
     "short_url": "https://is.gd/oSREsM",
-    "feishu_sent_at": "2026-12-29T02:25:06+00:00"
+    "feishu_sent_at": "2026-12-29T10:02:47+00:00"
   },
   {
     "title": "United States-Mexico-Canada Agreement (USMCA), Article 10.12: Binational Panel Review: Notice of Request for Panel Review",
@@ -6281,9 +6573,9 @@
     "china_related": false,
     "risk_level": "P2",
     "matched_companies": [],
-    "fetched_at": "2026-12-29T02:25:04+00:00",
+    "fetched_at": "2026-12-29T10:02:44+00:00",
     "short_url": "https://is.gd/DefFyb",
-    "feishu_sent_at": "2026-12-29T02:25:06+00:00"
+    "feishu_sent_at": "2026-12-29T10:02:47+00:00"
   },
   {
     "title": "Schedule of Application Fees",
@@ -6297,7 +6589,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-29T02:25:04+00:00"
+    "fetched_at": "2026-12-29T10:02:44+00:00"
   },
   {
     "title": "Combined Notice of Filings #1",
@@ -6311,7 +6603,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-29T02:25:04+00:00"
+    "fetched_at": "2026-12-29T10:02:44+00:00"
   },
   {
     "title": "Combined Notice of Filings",
@@ -6325,7 +6617,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-29T02:25:04+00:00"
+    "fetched_at": "2026-12-29T10:02:44+00:00"
   },
   {
     "title": "Determination Regarding Price-Based Beef Safeguard Under the U.S.-Australia Free Trade Agreement",
@@ -6339,9 +6631,9 @@
     "china_related": false,
     "risk_level": "P2",
     "matched_companies": [],
-    "fetched_at": "2026-12-29T02:25:04+00:00",
+    "fetched_at": "2026-12-29T10:02:44+00:00",
     "short_url": "https://is.gd/Twn9zA",
-    "feishu_sent_at": "2026-12-29T02:25:06+00:00"
+    "feishu_sent_at": "2026-12-29T10:02:47+00:00"
   },
   {
     "title": "Hazardous Materials: Harmonization With International Standards",
@@ -6355,7 +6647,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-29T02:25:04+00:00"
+    "fetched_at": "2026-12-29T10:02:44+00:00"
   },
   {
     "title": "Additional Controlled Negative Pressure REDON Fit Testing Protocol: Respiratory Protection Standard",
@@ -6369,7 +6661,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-29T02:25:04+00:00"
+    "fetched_at": "2026-12-29T10:02:44+00:00"
   },
   {
     "title": "Order Under Consumer Product Safety Act Section 15(c)(1), 15 U.S.C. 2064(c)(1)",
@@ -6383,7 +6675,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-29T02:25:04+00:00"
+    "fetched_at": "2026-12-29T10:02:44+00:00"
   },
   {
     "title": "Combined Notice of Filings #1",
