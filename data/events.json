@@ -1,5 +1,305 @@
 [
   {
+    "title": "China - Somalia trade surpasses $1b in 2025 as strategic partnership gains momentum",
+    "url": "https://www.globaltimes.cn/page/202612/1377139.shtml",
+    "published": "20261229T170000Z",
+    "source": "globaltimes.cn",
+    "country": "China",
+    "snippet": "",
+    "type": "news",
+    "id": "1598218e9782b4a40bd1",
+    "china_related": true,
+    "risk_level": "P2",
+    "matched_companies": [],
+    "fetched_at": "2026-12-29T18:01:03+00:00",
+    "short_url": "https://is.gd/XKB0qXp",
+    "feishu_sent_at": "2026-12-29T18:01:06+00:00"
+  },
+  {
+    "title": "一  卖  一  买 ， 读懂中国外贸的两个超级角色",
+    "url": "https://www.yangtse.com/news/yw/202612/t20261229_427428.html",
+    "published": "20261229T170000Z",
+    "source": "yangtse.com",
+    "country": "China",
+    "snippet": "",
+    "type": "news",
+    "id": "eb4e8503c6699e65ea71",
+    "china_related": true,
+    "risk_level": "P2",
+    "matched_companies": [],
+    "fetched_at": "2026-12-29T18:01:03+00:00",
+    "short_url": "https://is.gd/pzapab",
+    "feishu_sent_at": "2026-12-29T18:01:06+00:00"
+  },
+  {
+    "title": "Hormuz Tensions Keep Brent Above $90 Into Year - End",
+    "url": "https://oilprice.com/Energy/Crude-Oil/Hormuz-Tensions-Keep-Brent-Above-90-Into-Year-End.html",
+    "published": "20261229T170000Z",
+    "source": "oilprice.com",
+    "country": "United States",
+    "snippet": "",
+    "type": "news",
+    "id": "9ac15596a80973fa1873",
+    "china_related": false,
+    "risk_level": "P3",
+    "matched_companies": [],
+    "fetched_at": "2026-12-29T18:01:03+00:00"
+  },
+  {
+    "title": "Rupee at 96 , gold up 15 %, AI crash a key risk : SBI Funds Management big calls for 2027",
+    "url": "https://www.businesstoday.in/latest/economy/story/rupee-at-96-gold-up-15-ai-crash-a-key-risk-sbi-funds-managements-big-calls-for-2027-576282-2026-12-29",
+    "published": "20261229T164500Z",
+    "source": "businesstoday.in",
+    "country": "India",
+    "snippet": "",
+    "type": "news",
+    "id": "82675c99090090038515",
+    "china_related": false,
+    "risk_level": "P3",
+    "matched_companies": [],
+    "fetched_at": "2026-12-29T18:01:03+00:00"
+  },
+  {
+    "title": "Yearender : Zimbabwe seeks to leverage deepening trade ties with China",
+    "url": "http://www.bignewsnetwork.com/news/279532097/yearender-zimbabwe-seeks-to-leverage-deepening-trade-ties-with-china",
+    "published": "20261229T164500Z",
+    "source": "bignewsnetwork.com",
+    "country": "United States",
+    "snippet": "",
+    "type": "news",
+    "id": "c234fa23e1f732794379",
+    "china_related": true,
+    "risk_level": "P2",
+    "matched_companies": [],
+    "fetched_at": "2026-12-29T18:01:03+00:00",
+    "short_url": "https://is.gd/gHDtOP",
+    "feishu_sent_at": "2026-12-29T18:01:06+00:00"
+  },
+  {
+    "title": "2026 : The world upended",
+    "url": "https://www.philstar.com/business/2026/12/30/2579855/2026-world-upended",
+    "published": "20261229T164500Z",
+    "source": "philstar.com",
+    "country": "Philippines",
+    "snippet": "",
+    "type": "news",
+    "id": "775aeb95e9030255cc4e",
+    "china_related": false,
+    "risk_level": "P3",
+    "matched_companies": [],
+    "fetched_at": "2026-12-29T18:01:03+00:00"
+  },
+  {
+    "title": "新华述评丨包容增长 ， 让发展成果更多更公平惠及各国人民 深入学习领会习近平主席二十国集团领导人峰会重要讲话述评之四 - 新华网",
+    "url": "https://www.news.cn/politics/leaders/20261229/eab01f2c40ee4ddf97b602d600a1deb0/c.html",
+    "published": "20261229T163000Z",
+    "source": "news.cn",
+    "country": "China",
+    "snippet": "",
+    "type": "news",
+    "id": "98adc359456127398249",
+    "china_related": false,
+    "risk_level": "P3",
+    "matched_companies": [],
+    "fetched_at": "2026-12-29T18:01:03+00:00"
+  },
+  {
+    "title": "非洲 ： 在动荡中承压 在变局中寻路",
+    "url": "https://world.qianlong.com/2026/1230/8769153.shtml",
+    "published": "20261229T163000Z",
+    "source": "world.qianlong.com",
+    "country": "China",
+    "snippet": "",
+    "type": "news",
+    "id": "9fdfc7b27765233e2540",
+    "china_related": false,
+    "risk_level": "P3",
+    "matched_companies": [],
+    "fetched_at": "2026-12-29T18:01:03+00:00"
+  },
+  {
+    "title": "Democrats Are Taking Control of Congress What That Means for the Economy and Your Wallet",
+    "url": "https://www.aol.com/articles/democrats-taking-control-congress-means-153913000.html",
+    "published": "20261229T163000Z",
+    "source": "aol.com",
+    "country": "United States",
+    "snippet": "",
+    "type": "news",
+    "id": "8c89606a0f0a141389cb",
+    "china_related": false,
+    "risk_level": "P3",
+    "matched_companies": [],
+    "fetched_at": "2026-12-29T18:01:03+00:00"
+  },
+  {
+    "title": "U . S . red meat industry was hopeful to see U . S .- China trade extension – KIWA Radio",
+    "url": "https://kiwaradio.com/news/u-s-red-meat-industry-was-hopeful-to-see-u-s-china-trade-extension/",
+    "published": "20261229T160000Z",
+    "source": "kiwaradio.com",
+    "country": "United States",
+    "snippet": "",
+    "type": "news",
+    "id": "4caa3a6d53e32bdbc179",
+    "china_related": true,
+    "risk_level": "P2",
+    "matched_companies": [],
+    "fetched_at": "2026-12-29T18:01:03+00:00",
+    "short_url": "https://is.gd/lA92uF",
+    "feishu_sent_at": "2026-12-29T18:01:06+00:00"
+  },
+  {
+    "title": "Od baterija do medicinskih proizvoda - Kina od januara smanjuje carine za 936 kategorija robe",
+    "url": "https://bizportal.rs/biz-info/svet/101097493/od-baterija-do-medicinskih-proizvoda---kina-od-januara-smanjuje-carine-za-936-kategorija-robe.html",
+    "published": "20261229T160000Z",
+    "source": "bizportal.rs",
+    "country": "",
+    "snippet": "",
+    "type": "news",
+    "id": "97437f951c3a93a40b2b",
+    "china_related": false,
+    "risk_level": "P3",
+    "matched_companies": [],
+    "fetched_at": "2026-12-29T18:01:03+00:00"
+  },
+  {
+    "title": "Trade deal to lift Himadri Speciality US export volumes by 15 - 20 % on tariff certainty , says CMD",
+    "url": "https://www.thehindubusinessline.com/companies/trade-deal-to-lift-himadri-specialitys-us-export-volumes-by-15-20-on-tariff-certainty-says-cmd/article71868227.ece",
+    "published": "20261229T154500Z",
+    "source": "thehindubusinessline.com",
+    "country": "India",
+    "snippet": "",
+    "type": "news",
+    "id": "ea120f0f8548c21264f6",
+    "china_related": false,
+    "risk_level": "P2",
+    "matched_companies": [],
+    "fetched_at": "2026-12-29T18:01:03+00:00",
+    "short_url": "https://is.gd/Gm34IW",
+    "feishu_sent_at": "2026-12-29T18:01:06+00:00"
+  },
+  {
+    "title": "Industrial inputs , capital goods dominate India imports from China as economy grows : Govt",
+    "url": "https://www.thehindubusinessline.com/economy/industrial-inputs-capital-goods-dominate-indias-imports-from-china-as-economy-grows-govt/article71869042.ece",
+    "published": "20261229T154500Z",
+    "source": "thehindubusinessline.com",
+    "country": "India",
+    "snippet": "",
+    "type": "news",
+    "id": "8317646cdd9d99a087bc",
+    "china_related": true,
+    "risk_level": "P2",
+    "matched_companies": [],
+    "fetched_at": "2026-12-29T18:01:03+00:00",
+    "short_url": "https://is.gd/oiHUID",
+    "feishu_sent_at": "2026-12-29T18:01:06+00:00"
+  },
+  {
+    "title": "一  卖  一  买 ， 读懂中国外贸的两个超级角色",
+    "url": "https://baijiahao.baidu.com/s?id=1885923835556804727",
+    "published": "20261229T154500Z",
+    "source": "baijiahao.baidu.com",
+    "country": "China",
+    "snippet": "",
+    "type": "news",
+    "id": "a021cace9230ea407e09",
+    "china_related": true,
+    "risk_level": "P2",
+    "matched_companies": [],
+    "fetched_at": "2026-12-29T18:01:03+00:00",
+    "short_url": "https://is.gd/OTn46Z",
+    "feishu_sent_at": "2026-12-29T18:01:06+00:00"
+  },
+  {
+    "title": "Europe needs cohesion and courage to tackle China economic threat and avoid further tilt to right | George Magnus",
+    "url": "https://www.theguardian.com/business/2026/dec/29/europe-needs-cohesion-and-courage-to-tackle-chinas-economic-threat-and-avoid-further-tilt-to-right",
+    "published": "20261229T153000Z",
+    "source": "theguardian.com",
+    "country": "United Kingdom",
+    "snippet": "",
+    "type": "news",
+    "id": "c681b8b2fff75e472382",
+    "china_related": true,
+    "risk_level": "P2",
+    "matched_companies": [],
+    "fetched_at": "2026-12-29T18:01:03+00:00",
+    "short_url": "https://is.gd/bXsmmO",
+    "feishu_sent_at": "2026-12-29T18:01:06+00:00"
+  },
+  {
+    "title": "新华述评丨包容增长 ， 让发展成果更多更公平惠及各国人民 深入学习领会习近平主席二十国集团领导人峰会重要讲话述评之四",
+    "url": "http://www.81.cn/yw_208727/16508459.html",
+    "published": "20261229T153000Z",
+    "source": "81.cn",
+    "country": "China",
+    "snippet": "",
+    "type": "news",
+    "id": "1bf55acc6d28f3b55687",
+    "china_related": false,
+    "risk_level": "P3",
+    "matched_companies": [],
+    "fetched_at": "2026-12-29T18:01:03+00:00"
+  },
+  {
+    "title": "وزیراعظم کا صنعتوں کیلئے بجلی کے نرخوں میں کمی کا اعلان",
+    "url": "https://dailyaaj.com.pk/news/166689",
+    "published": "20261229T151500Z",
+    "source": "dailyaaj.com.pk",
+    "country": "Pakistan",
+    "snippet": "",
+    "type": "news",
+    "id": "d3b82c51f2949f54d5ef",
+    "china_related": false,
+    "risk_level": "P3",
+    "matched_companies": [],
+    "fetched_at": "2026-12-29T18:01:03+00:00"
+  },
+  {
+    "title": "一  卖  一  买 ， 读懂中国外贸的两个超级角色",
+    "url": "https://baijiahao.baidu.com/s?id=1885919051926493113",
+    "published": "20261229T144500Z",
+    "source": "baijiahao.baidu.com",
+    "country": "China",
+    "snippet": "",
+    "type": "news",
+    "id": "a10a4072fa64ff739efc",
+    "china_related": true,
+    "risk_level": "P2",
+    "matched_companies": [],
+    "fetched_at": "2026-12-29T18:01:03+00:00",
+    "short_url": "https://is.gd/FXOJT3",
+    "feishu_sent_at": "2026-12-29T18:01:06+00:00"
+  },
+  {
+    "title": "详解2027年关税调整 ： 一降一升  折射中国产业升级 _ 东方财富网",
+    "url": "https://finance.eastmoney.com/a/202612293967113094.html",
+    "published": "20261229T141500Z",
+    "source": "finance.eastmoney.com",
+    "country": "China",
+    "snippet": "",
+    "type": "news",
+    "id": "95532f4e6017a4180de5",
+    "china_related": true,
+    "risk_level": "P2",
+    "matched_companies": [],
+    "fetched_at": "2026-12-29T18:01:03+00:00",
+    "short_url": "https://is.gd/r8QyhP",
+    "feishu_sent_at": "2026-12-29T18:01:06+00:00"
+  },
+  {
+    "title": "نشرة أخبار اقتصادية صينية - شبكة فلسطين للأنباء",
+    "url": "https://www.shfanews.net/post/351794",
+    "published": "20261229T141500Z",
+    "source": "shfanews.net",
+    "country": "Israel",
+    "snippet": "",
+    "type": "news",
+    "id": "047ada31e98492d142a5",
+    "china_related": false,
+    "risk_level": "P3",
+    "matched_companies": [],
+    "fetched_at": "2026-12-29T18:01:03+00:00"
+  },
+  {
     "title": "Mongolia enthrones an 11 - year - old boy as its new spiritual leader",
     "url": "https://isp.netscape.com:443/news/world/story/0001/20261229/4fc12cee3e64941ac0de39ee17a47a57",
     "published": "20261229T093000Z",
@@ -6467,7 +6767,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-29T10:02:44+00:00"
+    "fetched_at": "2026-12-29T18:01:03+00:00"
   },
   {
     "title": "Notice of Receipt of Complaint; Solicitation of Comments Relating to the Public Interest",
@@ -6481,7 +6781,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-29T10:02:44+00:00"
+    "fetched_at": "2026-12-29T18:01:03+00:00"
   },
   {
     "title": "Certain Beverage Brewing Products and Components Thereof; Notice of Commission Determination Not To Review an Initial Determination Terminating the Investigation in Its Entirety Based on Withdrawal of the Complaint; Termination of the Investigation",
@@ -6495,7 +6795,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-29T10:02:44+00:00"
+    "fetched_at": "2026-12-29T18:01:03+00:00"
   },
   {
     "title": "Aluminum Lithographic Printing Plates From the People's Republic of China: Preliminary Results of Antidumping Duty Administrative Review; 2024-2025",
@@ -6509,9 +6809,9 @@
     "china_related": true,
     "risk_level": "P2",
     "matched_companies": [],
-    "fetched_at": "2026-12-29T10:02:44+00:00",
+    "fetched_at": "2026-12-29T18:01:03+00:00",
     "short_url": "https://is.gd/cNoJgL",
-    "feishu_sent_at": "2026-12-29T10:02:47+00:00"
+    "feishu_sent_at": "2026-12-29T18:01:06+00:00"
   },
   {
     "title": "Certain Aluminum Foil From the Republic of Türkiye: Preliminary Results of Countervailing Duty Administrative Review; 2024",
@@ -6525,9 +6825,9 @@
     "china_related": false,
     "risk_level": "P2",
     "matched_companies": [],
-    "fetched_at": "2026-12-29T10:02:44+00:00",
+    "fetched_at": "2026-12-29T18:01:03+00:00",
     "short_url": "https://is.gd/rfestb",
-    "feishu_sent_at": "2026-12-29T10:02:47+00:00"
+    "feishu_sent_at": "2026-12-29T18:01:06+00:00"
   },
   {
     "title": "Crystalline Silicon Photovoltaic Cells, Whether or Not Assembled into Modules, From the People's Republic of China: Final Results and Rescission, in Part, of Antidumping Duty Administrative Review; 2023-2024",
@@ -6541,9 +6841,9 @@
     "china_related": true,
     "risk_level": "P2",
     "matched_companies": [],
-    "fetched_at": "2026-12-29T10:02:44+00:00",
+    "fetched_at": "2026-12-29T18:01:03+00:00",
     "short_url": "https://is.gd/4b9Mbt",
-    "feishu_sent_at": "2026-12-29T10:02:47+00:00"
+    "feishu_sent_at": "2026-12-29T18:01:06+00:00"
   },
   {
     "title": "Forged Steel Fluid End Blocks From Germany: Notice of Court Decision Not in Harmony With the Final Determination of Antidumping Investigation; Notice of Amended Final Determination; Notice of Amended Order",
@@ -6557,9 +6857,9 @@
     "china_related": false,
     "risk_level": "P2",
     "matched_companies": [],
-    "fetched_at": "2026-12-29T10:02:44+00:00",
+    "fetched_at": "2026-12-29T18:01:03+00:00",
     "short_url": "https://is.gd/oSREsM",
-    "feishu_sent_at": "2026-12-29T10:02:47+00:00"
+    "feishu_sent_at": "2026-12-29T18:01:06+00:00"
   },
   {
     "title": "United States-Mexico-Canada Agreement (USMCA), Article 10.12: Binational Panel Review: Notice of Request for Panel Review",
@@ -6573,9 +6873,9 @@
     "china_related": false,
     "risk_level": "P2",
     "matched_companies": [],
-    "fetched_at": "2026-12-29T10:02:44+00:00",
+    "fetched_at": "2026-12-29T18:01:03+00:00",
     "short_url": "https://is.gd/DefFyb",
-    "feishu_sent_at": "2026-12-29T10:02:47+00:00"
+    "feishu_sent_at": "2026-12-29T18:01:06+00:00"
   },
   {
     "title": "Schedule of Application Fees",
@@ -6589,7 +6889,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-29T10:02:44+00:00"
+    "fetched_at": "2026-12-29T18:01:03+00:00"
   },
   {
     "title": "Combined Notice of Filings #1",
@@ -6603,7 +6903,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-29T10:02:44+00:00"
+    "fetched_at": "2026-12-29T18:01:03+00:00"
   },
   {
     "title": "Combined Notice of Filings",
@@ -6617,7 +6917,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-29T10:02:44+00:00"
+    "fetched_at": "2026-12-29T18:01:03+00:00"
   },
   {
     "title": "Determination Regarding Price-Based Beef Safeguard Under the U.S.-Australia Free Trade Agreement",
@@ -6631,9 +6931,9 @@
     "china_related": false,
     "risk_level": "P2",
     "matched_companies": [],
-    "fetched_at": "2026-12-29T10:02:44+00:00",
+    "fetched_at": "2026-12-29T18:01:03+00:00",
     "short_url": "https://is.gd/Twn9zA",
-    "feishu_sent_at": "2026-12-29T10:02:47+00:00"
+    "feishu_sent_at": "2026-12-29T18:01:06+00:00"
   },
   {
     "title": "Hazardous Materials: Harmonization With International Standards",
@@ -6647,7 +6947,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-29T10:02:44+00:00"
+    "fetched_at": "2026-12-29T18:01:03+00:00"
   },
   {
     "title": "Additional Controlled Negative Pressure REDON Fit Testing Protocol: Respiratory Protection Standard",
@@ -6661,7 +6961,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-29T10:02:44+00:00"
+    "fetched_at": "2026-12-29T18:01:03+00:00"
   },
   {
     "title": "Order Under Consumer Product Safety Act Section 15(c)(1), 15 U.S.C. 2064(c)(1)",
@@ -6675,7 +6975,7 @@
     "china_related": false,
     "risk_level": "P3",
     "matched_companies": [],
-    "fetched_at": "2026-12-29T10:02:44+00:00"
+    "fetched_at": "2026-12-29T18:01:03+00:00"
   },
   {
     "title": "Combined Notice of Filings #1",
